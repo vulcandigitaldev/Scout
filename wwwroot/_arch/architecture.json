@@ -1,0 +1,1530 @@
+{
+  "Nodes": [
+    {
+      "Id": "proj:8864661e-5545-468d-b16a-d2f2f0186942",
+      "Kind": "project",
+      "Name": "StageCoach.AppHost",
+      "Layer": null,
+      "ProjectPath": "/home/mitchell/Documents/GitHub/StageCoach_Aspire/StageCoach.AppHost/StageCoach.AppHost.csproj",
+      "Namespace": null
+    },
+    {
+      "Id": "proj:02579a96-5941-43a4-bf83-5e52748aab85",
+      "Kind": "project",
+      "Name": "StageCoach.ServiceDefaults",
+      "Layer": null,
+      "ProjectPath": "/home/mitchell/Documents/GitHub/StageCoach_Aspire/StageCoach.ServiceDefaults/StageCoach.ServiceDefaults.csproj",
+      "Namespace": null
+    },
+    {
+      "Id": "proj:80f3c4f9-1e6f-47f4-877b-236ad34e9126",
+      "Kind": "project",
+      "Name": "StageCoach.ApiService",
+      "Layer": "UI",
+      "ProjectPath": "/home/mitchell/Documents/GitHub/StageCoach_Aspire/StageCoach.ApiService/StageCoach.ApiService.csproj",
+      "Namespace": null
+    },
+    {
+      "Id": "proj:36b3082f-f8b5-403d-85a3-abb27604b541",
+      "Kind": "project",
+      "Name": "StageCoach.Web",
+      "Layer": "UI",
+      "ProjectPath": "/home/mitchell/Documents/GitHub/StageCoach_Aspire/StageCoach.Web/StageCoach.Web.csproj",
+      "Namespace": null
+    },
+    {
+      "Id": "proj:d1f9f0b3-719d-416c-a83e-05ce2fb74f06",
+      "Kind": "project",
+      "Name": "StageCoach.Tests",
+      "Layer": null,
+      "ProjectPath": "/home/mitchell/Documents/GitHub/StageCoach_Aspire/StageCoach.Tests/StageCoach.Tests.csproj",
+      "Namespace": null
+    },
+    {
+      "Id": "type:StageCoach.Tests.TenantIsolationTests",
+      "Kind": "type",
+      "Name": "StageCoach.Tests.TenantIsolationTests",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.Tests"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Data.StageCoachDbContext",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Data"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.ChildrenController",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.ChildrenController",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Child",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.CreateChildRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.CreateChildRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.UpdateChildRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.UpdateChildRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.AddGuardianRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.AddGuardianRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.EnrollmentsController",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Enrollment",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Enrollment",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.EnrollmentStatus",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.EnrollmentStatus",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.CreateEnrollmentRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.CreateEnrollmentRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.EventsController",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.EventsController",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Event",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.EventType",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.EventType",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.CreateEventRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.CreateEventRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.UpdateEventRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.UpdateEventRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.EventEnrollmentStatus",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.EventEnrollmentStatus",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.StudiosController",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.StudiosController",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Studio",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Studio",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.CreateStudioRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.CreateStudioRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.UpdateStudioRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.UpdateStudioRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.TenantsController",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.TenantsController",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Tenant",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Tenant",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.CreateTenantRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.CreateTenantRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.UpdateTenantRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.UpdateTenantRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.UsersController",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.UsersController",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.User",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.CreateUserRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.CreateUserRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Controllers.UpdateUserRequest",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Controllers.UpdateUserRequest",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Controllers"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.GuardianLink",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.GuardianLink",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.ClassSchedule",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.ClassSchedule",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.CampSession",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.CampSession",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Venue",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Venue",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Seat",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Seat",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Performance",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Performance",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.PriceTier",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.PriceTier",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Ticket",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Ticket",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Order",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Order",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Payment",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Payment",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.VolunteerOpportunity",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.VolunteerSignup",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.VolunteerSignup",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Role",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Role",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.CastAssignment",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.CastAssignment",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.CostumeItem",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.CostumeItem",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.FormTemplate",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.FormTemplate",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.FormSignature",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.FormSignature",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.AuditEvent",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.AuditEvent",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.Notification",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.Notification",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.Web.WeatherApiClient",
+      "Kind": "type",
+      "Name": "StageCoach.Web.WeatherApiClient",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.Web"
+    },
+    {
+      "Id": "type:StageCoach.Web.WeatherForecast",
+      "Kind": "type",
+      "Name": "StageCoach.Web.WeatherForecast",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.Web"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Migrations.init",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Migrations.init",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Migrations"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Migrations"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.TenantEntity",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.TenantEntity",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.GuardianRole",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.GuardianRole",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.OrderStatus",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.OrderStatus",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.PaymentStatus",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.PaymentStatus",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.TicketStatus",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.TicketStatus",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.VolunteerStatus",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.VolunteerStatus",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.CostumeStatus",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.CostumeStatus",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.AuditAction",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.AuditAction",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.NotificationType",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.NotificationType",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.NotificationStatus",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.NotificationStatus",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Models.UserRole",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Models.UserRole",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Models"
+    },
+    {
+      "Id": "type:StageCoach.ApiService.Services.DatabaseInitializer",
+      "Kind": "type",
+      "Name": "StageCoach.ApiService.Services.DatabaseInitializer",
+      "Layer": null,
+      "ProjectPath": null,
+      "Namespace": "StageCoach.ApiService.Services"
+    }
+  ],
+  "Edges": [
+    {
+      "From": "proj:80f3c4f9-1e6f-47f4-877b-236ad34e9126",
+      "To": "proj:02579a96-5941-43a4-bf83-5e52748aab85",
+      "Kind": "project-ref",
+      "Weight": 1
+    },
+    {
+      "From": "proj:36b3082f-f8b5-403d-85a3-abb27604b541",
+      "To": "proj:02579a96-5941-43a4-bf83-5e52748aab85",
+      "Kind": "project-ref",
+      "Weight": 1
+    },
+    {
+      "From": "proj:d1f9f0b3-719d-416c-a83e-05ce2fb74f06",
+      "To": "proj:80f3c4f9-1e6f-47f4-877b-236ad34e9126",
+      "Kind": "project-ref",
+      "Weight": 1
+    },
+    {
+      "From": "proj:d1f9f0b3-719d-416c-a83e-05ce2fb74f06",
+      "To": "proj:02579a96-5941-43a4-bf83-5e52748aab85",
+      "Kind": "project-ref",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.Tests.TenantIsolationTests",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
+      "To": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
+      "To": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
+      "To": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
+      "To": "type:StageCoach.ApiService.Controllers.CreateChildRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
+      "To": "type:StageCoach.ApiService.Controllers.UpdateChildRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
+      "To": "type:StageCoach.ApiService.Controllers.AddGuardianRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
+      "To": "type:StageCoach.ApiService.Models.Enrollment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
+      "To": "type:StageCoach.ApiService.Models.EnrollmentStatus",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
+      "To": "type:StageCoach.ApiService.Models.Enrollment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
+      "To": "type:StageCoach.ApiService.Models.Enrollment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
+      "To": "type:StageCoach.ApiService.Controllers.CreateEnrollmentRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
+      "To": "type:StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
+      "To": "type:StageCoach.ApiService.Models.Enrollment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EventsController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EventsController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EventsController",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EventsController",
+      "To": "type:StageCoach.ApiService.Models.EventType",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EventsController",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EventsController",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EventsController",
+      "To": "type:StageCoach.ApiService.Controllers.CreateEventRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EventsController",
+      "To": "type:StageCoach.ApiService.Controllers.UpdateEventRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.EventsController",
+      "To": "type:StageCoach.ApiService.Controllers.EventEnrollmentStatus",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
+      "To": "type:StageCoach.ApiService.Models.Studio",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
+      "To": "type:StageCoach.ApiService.Models.Studio",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
+      "To": "type:StageCoach.ApiService.Models.Studio",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
+      "To": "type:StageCoach.ApiService.Controllers.CreateStudioRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
+      "To": "type:StageCoach.ApiService.Controllers.UpdateStudioRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
+      "To": "type:StageCoach.ApiService.Models.Tenant",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
+      "To": "type:StageCoach.ApiService.Models.Tenant",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
+      "To": "type:StageCoach.ApiService.Models.Tenant",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
+      "To": "type:StageCoach.ApiService.Controllers.CreateTenantRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
+      "To": "type:StageCoach.ApiService.Controllers.UpdateTenantRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.UsersController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.UsersController",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.UsersController",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.UsersController",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.UsersController",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.UsersController",
+      "To": "type:StageCoach.ApiService.Controllers.CreateUserRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Controllers.UsersController",
+      "To": "type:StageCoach.ApiService.Controllers.UpdateUserRequest",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Tenant",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Studio",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.GuardianLink",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.ClassSchedule",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.CampSession",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Enrollment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Venue",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Seat",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Performance",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.PriceTier",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Ticket",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Order",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Payment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.VolunteerSignup",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Role",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.CastAssignment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.CostumeItem",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.FormTemplate",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.FormSignature",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.AuditEvent",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "To": "type:StageCoach.ApiService.Models.Notification",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.Web.WeatherApiClient",
+      "To": "type:StageCoach.Web.WeatherForecast",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Migrations.init",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.TenantEntity",
+      "To": "type:StageCoach.ApiService.Models.Tenant",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Child",
+      "To": "type:StageCoach.ApiService.Models.GuardianLink",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Child",
+      "To": "type:StageCoach.ApiService.Models.Enrollment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Child",
+      "To": "type:StageCoach.ApiService.Models.CastAssignment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Child",
+      "To": "type:StageCoach.ApiService.Models.CostumeItem",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Child",
+      "To": "type:StageCoach.ApiService.Models.FormSignature",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.GuardianLink",
+      "To": "type:StageCoach.ApiService.Models.GuardianRole",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.GuardianLink",
+      "To": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.GuardianLink",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Event",
+      "To": "type:StageCoach.ApiService.Models.EventType",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Event",
+      "To": "type:StageCoach.ApiService.Models.Studio",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Event",
+      "To": "type:StageCoach.ApiService.Models.ClassSchedule",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Event",
+      "To": "type:StageCoach.ApiService.Models.CampSession",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Event",
+      "To": "type:StageCoach.ApiService.Models.Enrollment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Event",
+      "To": "type:StageCoach.ApiService.Models.Performance",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Event",
+      "To": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Event",
+      "To": "type:StageCoach.ApiService.Models.Role",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.ClassSchedule",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.CampSession",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Enrollment",
+      "To": "type:StageCoach.ApiService.Models.EnrollmentStatus",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Enrollment",
+      "To": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Enrollment",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Enrollment",
+      "To": "type:StageCoach.ApiService.Models.Order",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Order",
+      "To": "type:StageCoach.ApiService.Models.OrderStatus",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Order",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Order",
+      "To": "type:StageCoach.ApiService.Models.Payment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Order",
+      "To": "type:StageCoach.ApiService.Models.Ticket",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Order",
+      "To": "type:StageCoach.ApiService.Models.Enrollment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Payment",
+      "To": "type:StageCoach.ApiService.Models.PaymentStatus",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Payment",
+      "To": "type:StageCoach.ApiService.Models.Order",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Ticket",
+      "To": "type:StageCoach.ApiService.Models.TicketStatus",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Ticket",
+      "To": "type:StageCoach.ApiService.Models.Performance",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Ticket",
+      "To": "type:StageCoach.ApiService.Models.Seat",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Ticket",
+      "To": "type:StageCoach.ApiService.Models.Order",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
+      "To": "type:StageCoach.ApiService.Models.VolunteerSignup",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.VolunteerSignup",
+      "To": "type:StageCoach.ApiService.Models.VolunteerStatus",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.VolunteerSignup",
+      "To": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.VolunteerSignup",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Role",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Role",
+      "To": "type:StageCoach.ApiService.Models.CastAssignment",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Role",
+      "To": "type:StageCoach.ApiService.Models.CostumeItem",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.CastAssignment",
+      "To": "type:StageCoach.ApiService.Models.Role",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.CastAssignment",
+      "To": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.CostumeItem",
+      "To": "type:StageCoach.ApiService.Models.CostumeStatus",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.CostumeItem",
+      "To": "type:StageCoach.ApiService.Models.Role",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.CostumeItem",
+      "To": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.FormTemplate",
+      "To": "type:StageCoach.ApiService.Models.FormSignature",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.FormSignature",
+      "To": "type:StageCoach.ApiService.Models.FormTemplate",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.FormSignature",
+      "To": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.FormSignature",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.AuditEvent",
+      "To": "type:StageCoach.ApiService.Models.AuditAction",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.AuditEvent",
+      "To": "type:StageCoach.ApiService.Models.Tenant",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.AuditEvent",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Notification",
+      "To": "type:StageCoach.ApiService.Models.NotificationType",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Notification",
+      "To": "type:StageCoach.ApiService.Models.NotificationStatus",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Notification",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Tenant",
+      "To": "type:StageCoach.ApiService.Models.Studio",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Tenant",
+      "To": "type:StageCoach.ApiService.Models.User",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Tenant",
+      "To": "type:StageCoach.ApiService.Models.Child",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Studio",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Studio",
+      "To": "type:StageCoach.ApiService.Models.Venue",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.User",
+      "To": "type:StageCoach.ApiService.Models.UserRole",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.User",
+      "To": "type:StageCoach.ApiService.Models.GuardianLink",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.User",
+      "To": "type:StageCoach.ApiService.Models.Order",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.User",
+      "To": "type:StageCoach.ApiService.Models.VolunteerSignup",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Venue",
+      "To": "type:StageCoach.ApiService.Models.Studio",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Venue",
+      "To": "type:StageCoach.ApiService.Models.Seat",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Venue",
+      "To": "type:StageCoach.ApiService.Models.Performance",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Seat",
+      "To": "type:StageCoach.ApiService.Models.Venue",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Seat",
+      "To": "type:StageCoach.ApiService.Models.Ticket",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Performance",
+      "To": "type:StageCoach.ApiService.Models.Event",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Performance",
+      "To": "type:StageCoach.ApiService.Models.Venue",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Performance",
+      "To": "type:StageCoach.ApiService.Models.PriceTier",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.Performance",
+      "To": "type:StageCoach.ApiService.Models.Ticket",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Models.PriceTier",
+      "To": "type:StageCoach.ApiService.Models.Performance",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Services.DatabaseInitializer",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "type:StageCoach.ApiService.Services.DatabaseInitializer",
+      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
+      "Kind": "type-usage",
+      "Weight": 1
+    },
+    {
+      "From": "proj:d1f9f0b3-719d-416c-a83e-05ce2fb74f06",
+      "To": "proj:80f3c4f9-1e6f-47f4-877b-236ad34e9126",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    }
+  ],
+  "Metrics": {
+    "ProjectCount": 5,
+    "EdgeCount": 160
+  }
+}

@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="/" />
+    <link rel="stylesheet" href="@Assets["lib/bootstrap/dist/css/bootstrap.min.css"]" />
+    <link rel="stylesheet" href="@Assets["app.css"]" />
+    <link rel="stylesheet" href="@Assets["Scout.styles.css"]" />
+    <ImportMap />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <HeadOutlet />
+</head>
+
+<body>
+    <Routes />
+    <script src="_framework/blazor.web.js"></script>
+    <script src="~/lib/mermaid/mermaid.min.js"></script>
+    <script src="~/js/mermaidInterop.js"></script>
+    <!-- Mermaid from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+
+    <!-- Inline interop -->
+    <script>
+        window.mermaidInterop = {
+            init: function () {
+                if (window.mermaid && !window.__mermaidInited) {
+                    window.mermaid.initialize({ startOnLoad: false, securityLevel: "loose" });
+                    window.__mermaidInited = true;
+                }
+            },
+            render: async function (elementId, mermaidText) {
+                if (!window.mermaid) return;
+                try {
+                    const { svg } = await window.mermaid.render(`mmd-${Date.now()}`, mermaidText);
+                    const el = document.getElementById(elementId);
+                    if (el) {
+                        el.innerHTML = svg;
+                        const svgEl = el.querySelector("svg");
+                        if (svgEl) {
+                            svgEl.setAttribute("width", "100%");
+                            svgEl.setAttribute("height", "100%");
+                            svgEl.removeAttribute("style");
+                        }
+                    }
+                } catch (err) {
+                    console.error("Mermaid render error:", err);
+                }
+            }
+        };
+        window.mermaidInterop.downloadSvg = function (elementId, filename) {
+            const el = document.getElementById(elementId);
+            if (!el) return;
+            const svgEl = el.querySelector("svg");
+            if (!svgEl) return;
+
+            const serializer = new XMLSerializer();
+            const svgString = serializer.serializeToString(svgEl);
+
+            const a = document.createElement("a");
+            a.href = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgString);
+            a.download = filename || "diagram.svg";
+            a.click();
+        };
+    </script>
+</body>
+
+</html>

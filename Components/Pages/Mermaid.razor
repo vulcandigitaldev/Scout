@@ -1,0 +1,31 @@
+﻿@using Microsoft.JSInterop
+@inject IJSRuntime JS
+
+<div id="@_targetId" style="width:100%; height:80vh; overflow:auto; border:1px solid #ccc"></div>
+<button class="btn btn-secondary" @onclick="DownloadPng">Download as PNG</button>
+
+@code {
+    [Parameter] public string? Diagram { get; set; }
+    private string _targetId = $"mermaid-{Guid.NewGuid():N}";
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            await JS.InvokeVoidAsync("mermaidInterop.init");
+        }
+        if (!string.IsNullOrWhiteSpace(Diagram))
+        {
+            await JS.InvokeVoidAsync("mermaidInterop.render", _targetId, Diagram);
+        }
+    }
+    private async Task DownloadPng()
+    {
+        await JS.InvokeVoidAsync("mermaidInterop.downloadSvg", _targetId, "architecture.svg");
+    }
+    protected override bool ShouldRender()
+    {
+        // Re-render only when Diagram changes
+        return true;
+    }
+}

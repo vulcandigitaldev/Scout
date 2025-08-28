@@ -1,0 +1,165 @@
+﻿@page "/"
+@using System.Text.Json
+@using Scout
+@using Scout.Services
+@inject Scanner Scanner
+@inject IWebHostEnvironment Env
+@rendermode InteractiveServer
+
+<PageTitle>Home</PageTitle>
+
+<h3>Architecture Scanner</h3>
+
+<div class="card p-3">
+    <EditForm Model="@this" FormName="ScanForm" OnSubmit="Scan">
+        <div class="mb-2">
+            <label class="form-label">Path to .sln or .csproj (server file system)</label>
+            <InputText @bind-Value="InputPath" class="form-control" placeholder="C:\repos\MySolution\MySolution.sln" />
+        </div>
+        <div class="form-check mb-2">
+            <InputCheckbox @bind-Value="IncludeTypeEdges" class="form-check-input" />
+            <label class="form-check-label">Include Type-Level Edges (slower, more detailed)</label>
+        </div>
+        <div class="form-check mb-3">
+            <InputCheckbox @bind-Value="EmitMermaid" class="form-check-input" />
+            <label class="form-check-label">Render Mermaid Graph</label>
+        </div>
+        <button class="btn btn-primary" disabled="@IsBusy" @onclick="Scan">@(IsBusy ? "Scanning..." : "Scan")</button>
+    </EditForm>
+</div>
+
+@if (Error is not null)
+{
+    <div class="alert alert-danger mt-3">@Error</div>
+}
+
+@if (Graph is not null)
+{
+    <div class="mt-4">
+        <h5>Summary</h5>
+        <ul>
+            <li><b>Nodes:</b> @Graph.Nodes.Count</li>
+            <li><b>Edges:</b> @Graph.Edges.Count</li>
+            @if (Graph.Metrics is not null)
+            {
+                @foreach (var kv in Graph.Metrics)
+                {
+                    <li><b>@kv.Key:</b> @kv.Value</li>
+                }
+            }
+        </ul>
+    </div>
+
+    @if (EmitMermaid)
+    {
+        <div class="mt-4">
+            <h5>Graph (Mermaid)</h5>
+            <Mermaid Diagram="@MermaidText" />
+        </div>
+    }
+
+    <div class="mt-3">
+        <h6>Artifacts</h6>
+        
+        <ul>
+            @if (!string.IsNullOrEmpty(JsonOutPath))
+            {
+                <li><a href="@JsonOutHref" target="_blank">architecture.json</a></li>
+            }
+            @if (!string.IsNullOrEmpty(MermaidOutPath))
+            {
+                <li><a href="@MermaidOutHref" target="_blank">architecture.mmd</a></li>
+            }
+        </ul>
+    </div>
+}
+
+@code {
+    // UI state
+    public string? InputPath { get; set; }
+    public bool IncludeTypeEdges { get; set; } = false;
+    public bool EmitMermaid { get; set; } = true;
+    public bool IsBusy { get; set; }
+    public string? Error { get; set; }
+
+    // Results
+    public ScanGraph? Graph { get; set; }
+    public string? MermaidText { get; set; }
+    public string? JsonOutPath { get; set; }
+    public string? MermaidOutPath { get; set; }
+
+    private string JsonOutHref => ToWebHref(JsonOutPath);
+    private string MermaidOutHref => ToWebHref(MermaidOutPath);
+
+    private async Task Scan()
+    {
+        Error = null;
+        Graph = null;
+        MermaidText = null;
+        JsonOutPath = MermaidOutPath = null;
+
+        if (string.IsNullOrWhiteSpace(InputPath))
+        {
+            Error = "Please enter a path to a .sln or .csproj on the server.";
+            return;
+        }
+
+        try
+        {
+            IsBusy = true;
+
+            var options = new ScanOptions
+            {
+                SolutionOrProjectPath = InputPath!,
+                IncludeTypeLevelEdges = IncludeTypeEdges,
+                IncludePackageReferences = true,
+                Parallelize = true,
+                MaxEdgesPerNode = 500
+            };
+
+            Graph = await Scanner.ScanAsync(options);
+
+            // Export Mermaid
+            if (EmitMermaid)
+            {
+                var mmd = new MermaidExporter().Export(Graph);
+                MermaidText = mmd;
+            }
+
+            // Persist artifacts to wwwroot/_arch for quick download
+            var www = Env.WebRootPath ?? Path.Combine(AppContext.BaseDirectory, "wwwroot");
+            var dir = Path.Combine(www, "_arch");
+            Directory.CreateDirectory(dir);
+
+            var jsonPath = Path.Combine(dir, "architecture.json");
+            await File.WriteAllTextAsync(jsonPath, JsonSerializer.Serialize(Graph, new JsonSerializerOptions { WriteIndented = true }));
+            JsonOutPath = jsonPath;
+
+            if (EmitMermaid && MermaidText is not null)
+            {
+                var mermaidPath = Path.Combine(dir, "architecture.mmd");
+                await File.WriteAllTextAsync(mermaidPath, MermaidText);
+                MermaidOutPath = mermaidPath;
+            }
+        }
+        catch (Exception ex)
+        {
+            Error = ex.Message;
+        }
+        finally
+        {
+            IsBusy = false;
+            StateHasChanged();
+        }
+    }
+
+    private static string ToWebHref(string? fullPath)
+    {
+        if (string.IsNullOrWhiteSpace(fullPath)) return "#";
+        // Convert absolute wwwroot path to relative / path
+        // e.g., C:\app\wwwroot\_arch\file -> /_arch/file
+        var idx = fullPath.Replace('\\','/').LastIndexOf("/wwwroot/", StringComparison.OrdinalIgnoreCase);
+        if (idx >= 0) return fullPath.Replace('\\','/').Substring(idx + "/wwwroot".Length);
+        return "#";
+    }
+}

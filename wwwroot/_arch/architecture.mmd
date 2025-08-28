@@ -1,0 +1,231 @@
+flowchart LR
+  proj_8864661e_5545_468d_b16a_d2f2f0186942["StageCoach.AppHost<br/>project"]
+  proj_02579a96_5941_43a4_bf83_5e52748aab85["StageCoach.ServiceDefaults<br/>project"]
+  proj_80f3c4f9_1e6f_47f4_877b_236ad34e9126["StageCoach.ApiService<br/>project|UI"]
+  proj_36b3082f_f8b5_403d_85a3_abb27604b541["StageCoach.Web<br/>project|UI"]
+  proj_d1f9f0b3_719d_416c_a83e_05ce2fb74f06["StageCoach.Tests<br/>project"]
+  type_StageCoach.Tests.TenantIsolationTests["StageCoach.Tests.TenantIsolationTests<br/>type"]
+  type_StageCoach.ApiService.Data.StageCoachDbContext["StageCoach.ApiService.Data.StageCoachDbContext<br/>type"]
+  type_StageCoach.ApiService.Controllers.ChildrenController["StageCoach.ApiService.Controllers.ChildrenController<br/>type"]
+  type_StageCoach.ApiService.Models.Child["StageCoach.ApiService.Models.Child<br/>type"]
+  type_StageCoach.ApiService.Controllers.CreateChildRequest["StageCoach.ApiService.Controllers.CreateChildRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.UpdateChildRequest["StageCoach.ApiService.Controllers.UpdateChildRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.AddGuardianRequest["StageCoach.ApiService.Controllers.AddGuardianRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.EnrollmentsController["StageCoach.ApiService.Controllers.EnrollmentsController<br/>type"]
+  type_StageCoach.ApiService.Models.Enrollment["StageCoach.ApiService.Models.Enrollment<br/>type"]
+  type_StageCoach.ApiService.Models.EnrollmentStatus["StageCoach.ApiService.Models.EnrollmentStatus<br/>type"]
+  type_StageCoach.ApiService.Controllers.CreateEnrollmentRequest["StageCoach.ApiService.Controllers.CreateEnrollmentRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest["StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.EventsController["StageCoach.ApiService.Controllers.EventsController<br/>type"]
+  type_StageCoach.ApiService.Models.Event["StageCoach.ApiService.Models.Event<br/>type"]
+  type_StageCoach.ApiService.Models.EventType["StageCoach.ApiService.Models.EventType<br/>type"]
+  type_StageCoach.ApiService.Controllers.CreateEventRequest["StageCoach.ApiService.Controllers.CreateEventRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.UpdateEventRequest["StageCoach.ApiService.Controllers.UpdateEventRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.EventEnrollmentStatus["StageCoach.ApiService.Controllers.EventEnrollmentStatus<br/>type"]
+  type_StageCoach.ApiService.Controllers.StudiosController["StageCoach.ApiService.Controllers.StudiosController<br/>type"]
+  type_StageCoach.ApiService.Models.Studio["StageCoach.ApiService.Models.Studio<br/>type"]
+  type_StageCoach.ApiService.Controllers.CreateStudioRequest["StageCoach.ApiService.Controllers.CreateStudioRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.UpdateStudioRequest["StageCoach.ApiService.Controllers.UpdateStudioRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.TenantsController["StageCoach.ApiService.Controllers.TenantsController<br/>type"]
+  type_StageCoach.ApiService.Models.Tenant["StageCoach.ApiService.Models.Tenant<br/>type"]
+  type_StageCoach.ApiService.Controllers.CreateTenantRequest["StageCoach.ApiService.Controllers.CreateTenantRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.UpdateTenantRequest["StageCoach.ApiService.Controllers.UpdateTenantRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.UsersController["StageCoach.ApiService.Controllers.UsersController<br/>type"]
+  type_StageCoach.ApiService.Models.User["StageCoach.ApiService.Models.User<br/>type"]
+  type_StageCoach.ApiService.Controllers.CreateUserRequest["StageCoach.ApiService.Controllers.CreateUserRequest<br/>type"]
+  type_StageCoach.ApiService.Controllers.UpdateUserRequest["StageCoach.ApiService.Controllers.UpdateUserRequest<br/>type"]
+  type_StageCoach.ApiService.Models.GuardianLink["StageCoach.ApiService.Models.GuardianLink<br/>type"]
+  type_StageCoach.ApiService.Models.ClassSchedule["StageCoach.ApiService.Models.ClassSchedule<br/>type"]
+  type_StageCoach.ApiService.Models.CampSession["StageCoach.ApiService.Models.CampSession<br/>type"]
+  type_StageCoach.ApiService.Models.Venue["StageCoach.ApiService.Models.Venue<br/>type"]
+  type_StageCoach.ApiService.Models.Seat["StageCoach.ApiService.Models.Seat<br/>type"]
+  type_StageCoach.ApiService.Models.Performance["StageCoach.ApiService.Models.Performance<br/>type"]
+  type_StageCoach.ApiService.Models.PriceTier["StageCoach.ApiService.Models.PriceTier<br/>type"]
+  type_StageCoach.ApiService.Models.Ticket["StageCoach.ApiService.Models.Ticket<br/>type"]
+  type_StageCoach.ApiService.Models.Order["StageCoach.ApiService.Models.Order<br/>type"]
+  type_StageCoach.ApiService.Models.Payment["StageCoach.ApiService.Models.Payment<br/>type"]
+  type_StageCoach.ApiService.Models.VolunteerOpportunity["StageCoach.ApiService.Models.VolunteerOpportunity<br/>type"]
+  type_StageCoach.ApiService.Models.VolunteerSignup["StageCoach.ApiService.Models.VolunteerSignup<br/>type"]
+  type_StageCoach.ApiService.Models.Role["StageCoach.ApiService.Models.Role<br/>type"]
+  type_StageCoach.ApiService.Models.CastAssignment["StageCoach.ApiService.Models.CastAssignment<br/>type"]
+  type_StageCoach.ApiService.Models.CostumeItem["StageCoach.ApiService.Models.CostumeItem<br/>type"]
+  type_StageCoach.ApiService.Models.FormTemplate["StageCoach.ApiService.Models.FormTemplate<br/>type"]
+  type_StageCoach.ApiService.Models.FormSignature["StageCoach.ApiService.Models.FormSignature<br/>type"]
+  type_StageCoach.ApiService.Models.AuditEvent["StageCoach.ApiService.Models.AuditEvent<br/>type"]
+  type_StageCoach.ApiService.Models.Notification["StageCoach.ApiService.Models.Notification<br/>type"]
+  type_StageCoach.Web.WeatherApiClient["StageCoach.Web.WeatherApiClient<br/>type"]
+  type_StageCoach.Web.WeatherForecast["StageCoach.Web.WeatherForecast<br/>type"]
+  type_StageCoach.ApiService.Migrations.init["StageCoach.ApiService.Migrations.init<br/>type"]
+  type_StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot["StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot<br/>type"]
+  type_StageCoach.ApiService.Models.TenantEntity["StageCoach.ApiService.Models.TenantEntity<br/>type"]
+  type_StageCoach.ApiService.Models.GuardianRole["StageCoach.ApiService.Models.GuardianRole<br/>type"]
+  type_StageCoach.ApiService.Models.OrderStatus["StageCoach.ApiService.Models.OrderStatus<br/>type"]
+  type_StageCoach.ApiService.Models.PaymentStatus["StageCoach.ApiService.Models.PaymentStatus<br/>type"]
+  type_StageCoach.ApiService.Models.TicketStatus["StageCoach.ApiService.Models.TicketStatus<br/>type"]
+  type_StageCoach.ApiService.Models.VolunteerStatus["StageCoach.ApiService.Models.VolunteerStatus<br/>type"]
+  type_StageCoach.ApiService.Models.CostumeStatus["StageCoach.ApiService.Models.CostumeStatus<br/>type"]
+  type_StageCoach.ApiService.Models.AuditAction["StageCoach.ApiService.Models.AuditAction<br/>type"]
+  type_StageCoach.ApiService.Models.NotificationType["StageCoach.ApiService.Models.NotificationType<br/>type"]
+  type_StageCoach.ApiService.Models.NotificationStatus["StageCoach.ApiService.Models.NotificationStatus<br/>type"]
+  type_StageCoach.ApiService.Models.UserRole["StageCoach.ApiService.Models.UserRole<br/>type"]
+  type_StageCoach.ApiService.Services.DatabaseInitializer["StageCoach.ApiService.Services.DatabaseInitializer<br/>type"]
+  proj_80f3c4f9_1e6f_47f4_877b_236ad34e9126 -->|project-ref:1| proj_02579a96_5941_43a4_bf83_5e52748aab85
+  proj_36b3082f_f8b5_403d_85a3_abb27604b541 -->|project-ref:1| proj_02579a96_5941_43a4_bf83_5e52748aab85
+  proj_d1f9f0b3_719d_416c_a83e_05ce2fb74f06 -->|project-ref:1| proj_80f3c4f9_1e6f_47f4_877b_236ad34e9126
+  proj_d1f9f0b3_719d_416c_a83e_05ce2fb74f06 -->|project-ref:1| proj_02579a96_5941_43a4_bf83_5e52748aab85
+  type_StageCoach.Tests.TenantIsolationTests -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Models.Child
+  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Models.Child
+  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Models.Child
+  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateChildRequest
+  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateChildRequest
+  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Controllers.AddGuardianRequest
+  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
+  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Models.EnrollmentStatus
+  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
+  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
+  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateEnrollmentRequest
+  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest
+  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
+  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Models.EventType
+  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateEventRequest
+  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateEventRequest
+  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.EventEnrollmentStatus
+  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
+  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
+  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
+  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateStudioRequest
+  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateStudioRequest
+  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
+  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
+  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
+  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateTenantRequest
+  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateTenantRequest
+  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateUserRequest
+  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateUserRequest
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Child
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.GuardianLink
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.ClassSchedule
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.CampSession
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Venue
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Seat
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Performance
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.PriceTier
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Ticket
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Order
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Payment
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerOpportunity
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerSignup
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Role
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.CastAssignment
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.CostumeItem
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.FormTemplate
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.FormSignature
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.AuditEvent
+  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Notification
+  type_StageCoach.Web.WeatherApiClient -->|type-usage:1| type_StageCoach.Web.WeatherForecast
+  type_StageCoach.ApiService.Migrations.init -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Models.TenantEntity -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
+  type_StageCoach.ApiService.Models.Child -->|type-usage:1| type_StageCoach.ApiService.Models.GuardianLink
+  type_StageCoach.ApiService.Models.Child -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
+  type_StageCoach.ApiService.Models.Child -->|type-usage:1| type_StageCoach.ApiService.Models.CastAssignment
+  type_StageCoach.ApiService.Models.Child -->|type-usage:1| type_StageCoach.ApiService.Models.CostumeItem
+  type_StageCoach.ApiService.Models.Child -->|type-usage:1| type_StageCoach.ApiService.Models.FormSignature
+  type_StageCoach.ApiService.Models.GuardianLink -->|type-usage:1| type_StageCoach.ApiService.Models.GuardianRole
+  type_StageCoach.ApiService.Models.GuardianLink -->|type-usage:1| type_StageCoach.ApiService.Models.Child
+  type_StageCoach.ApiService.Models.GuardianLink -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.EventType
+  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
+  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.ClassSchedule
+  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.CampSession
+  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
+  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.Performance
+  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerOpportunity
+  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.Role
+  type_StageCoach.ApiService.Models.ClassSchedule -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Models.CampSession -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Models.Enrollment -->|type-usage:1| type_StageCoach.ApiService.Models.EnrollmentStatus
+  type_StageCoach.ApiService.Models.Enrollment -->|type-usage:1| type_StageCoach.ApiService.Models.Child
+  type_StageCoach.ApiService.Models.Enrollment -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Models.Enrollment -->|type-usage:1| type_StageCoach.ApiService.Models.Order
+  type_StageCoach.ApiService.Models.Order -->|type-usage:1| type_StageCoach.ApiService.Models.OrderStatus
+  type_StageCoach.ApiService.Models.Order -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Models.Order -->|type-usage:1| type_StageCoach.ApiService.Models.Payment
+  type_StageCoach.ApiService.Models.Order -->|type-usage:1| type_StageCoach.ApiService.Models.Ticket
+  type_StageCoach.ApiService.Models.Order -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
+  type_StageCoach.ApiService.Models.Payment -->|type-usage:1| type_StageCoach.ApiService.Models.PaymentStatus
+  type_StageCoach.ApiService.Models.Payment -->|type-usage:1| type_StageCoach.ApiService.Models.Order
+  type_StageCoach.ApiService.Models.Ticket -->|type-usage:1| type_StageCoach.ApiService.Models.TicketStatus
+  type_StageCoach.ApiService.Models.Ticket -->|type-usage:1| type_StageCoach.ApiService.Models.Performance
+  type_StageCoach.ApiService.Models.Ticket -->|type-usage:1| type_StageCoach.ApiService.Models.Seat
+  type_StageCoach.ApiService.Models.Ticket -->|type-usage:1| type_StageCoach.ApiService.Models.Order
+  type_StageCoach.ApiService.Models.VolunteerOpportunity -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Models.VolunteerOpportunity -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerSignup
+  type_StageCoach.ApiService.Models.VolunteerSignup -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerStatus
+  type_StageCoach.ApiService.Models.VolunteerSignup -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerOpportunity
+  type_StageCoach.ApiService.Models.VolunteerSignup -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Models.Role -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Models.Role -->|type-usage:1| type_StageCoach.ApiService.Models.CastAssignment
+  type_StageCoach.ApiService.Models.Role -->|type-usage:1| type_StageCoach.ApiService.Models.CostumeItem
+  type_StageCoach.ApiService.Models.CastAssignment -->|type-usage:1| type_StageCoach.ApiService.Models.Role
+  type_StageCoach.ApiService.Models.CastAssignment -->|type-usage:1| type_StageCoach.ApiService.Models.Child
+  type_StageCoach.ApiService.Models.CostumeItem -->|type-usage:1| type_StageCoach.ApiService.Models.CostumeStatus
+  type_StageCoach.ApiService.Models.CostumeItem -->|type-usage:1| type_StageCoach.ApiService.Models.Role
+  type_StageCoach.ApiService.Models.CostumeItem -->|type-usage:1| type_StageCoach.ApiService.Models.Child
+  type_StageCoach.ApiService.Models.FormTemplate -->|type-usage:1| type_StageCoach.ApiService.Models.FormSignature
+  type_StageCoach.ApiService.Models.FormSignature -->|type-usage:1| type_StageCoach.ApiService.Models.FormTemplate
+  type_StageCoach.ApiService.Models.FormSignature -->|type-usage:1| type_StageCoach.ApiService.Models.Child
+  type_StageCoach.ApiService.Models.FormSignature -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Models.AuditEvent -->|type-usage:1| type_StageCoach.ApiService.Models.AuditAction
+  type_StageCoach.ApiService.Models.AuditEvent -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
+  type_StageCoach.ApiService.Models.AuditEvent -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Models.Notification -->|type-usage:1| type_StageCoach.ApiService.Models.NotificationType
+  type_StageCoach.ApiService.Models.Notification -->|type-usage:1| type_StageCoach.ApiService.Models.NotificationStatus
+  type_StageCoach.ApiService.Models.Notification -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Models.Tenant -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
+  type_StageCoach.ApiService.Models.Tenant -->|type-usage:1| type_StageCoach.ApiService.Models.User
+  type_StageCoach.ApiService.Models.Tenant -->|type-usage:1| type_StageCoach.ApiService.Models.Child
+  type_StageCoach.ApiService.Models.Studio -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Models.Studio -->|type-usage:1| type_StageCoach.ApiService.Models.Venue
+  type_StageCoach.ApiService.Models.User -->|type-usage:1| type_StageCoach.ApiService.Models.UserRole
+  type_StageCoach.ApiService.Models.User -->|type-usage:1| type_StageCoach.ApiService.Models.GuardianLink
+  type_StageCoach.ApiService.Models.User -->|type-usage:1| type_StageCoach.ApiService.Models.Order
+  type_StageCoach.ApiService.Models.User -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerSignup
+  type_StageCoach.ApiService.Models.Venue -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
+  type_StageCoach.ApiService.Models.Venue -->|type-usage:1| type_StageCoach.ApiService.Models.Seat
+  type_StageCoach.ApiService.Models.Venue -->|type-usage:1| type_StageCoach.ApiService.Models.Performance
+  type_StageCoach.ApiService.Models.Seat -->|type-usage:1| type_StageCoach.ApiService.Models.Venue
+  type_StageCoach.ApiService.Models.Seat -->|type-usage:1| type_StageCoach.ApiService.Models.Ticket
+  type_StageCoach.ApiService.Models.Performance -->|type-usage:1| type_StageCoach.ApiService.Models.Event
+  type_StageCoach.ApiService.Models.Performance -->|type-usage:1| type_StageCoach.ApiService.Models.Venue
+  type_StageCoach.ApiService.Models.Performance -->|type-usage:1| type_StageCoach.ApiService.Models.PriceTier
+  type_StageCoach.ApiService.Models.Performance -->|type-usage:1| type_StageCoach.ApiService.Models.Ticket
+  type_StageCoach.ApiService.Models.PriceTier -->|type-usage:1| type_StageCoach.ApiService.Models.Performance
+  type_StageCoach.ApiService.Services.DatabaseInitializer -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  type_StageCoach.ApiService.Services.DatabaseInitializer -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
+  proj_d1f9f0b3_719d_416c_a83e_05ce2fb74f06 -->|namespace-coupling:1| proj_80f3c4f9_1e6f_47f4_877b_236ad34e9126
