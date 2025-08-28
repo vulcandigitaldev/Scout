@@ -2,7 +2,7 @@
 @inject IJSRuntime JS
 
 <div id="@_targetId" style="width:100%; height:80vh; overflow:auto; border:1px solid #ccc"></div>
-<button class="btn btn-secondary" @onclick="DownloadPng">Download as PNG</button>
+<button class="btn btn-secondary" @onclick="DownloadSvg">Download as SVG</button>
 
 @code {
     [Parameter] public string? Diagram { get; set; }
@@ -19,7 +19,7 @@
             await JS.InvokeVoidAsync("mermaidInterop.render", _targetId, Diagram);
         }
     }
-    private async Task DownloadPng()
+    private async Task DownloadSvg()
     {
         await JS.InvokeVoidAsync("mermaidInterop.downloadSvg", _targetId, "architecture.svg");
     }

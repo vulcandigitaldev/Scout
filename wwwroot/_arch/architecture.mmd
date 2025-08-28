@@ -1,231 +1,186 @@
 flowchart LR
-  proj_8864661e_5545_468d_b16a_d2f2f0186942["StageCoach.AppHost<br/>project"]
-  proj_02579a96_5941_43a4_bf83_5e52748aab85["StageCoach.ServiceDefaults<br/>project"]
-  proj_80f3c4f9_1e6f_47f4_877b_236ad34e9126["StageCoach.ApiService<br/>project|UI"]
-  proj_36b3082f_f8b5_403d_85a3_abb27604b541["StageCoach.Web<br/>project|UI"]
-  proj_d1f9f0b3_719d_416c_a83e_05ce2fb74f06["StageCoach.Tests<br/>project"]
-  type_StageCoach.Tests.TenantIsolationTests["StageCoach.Tests.TenantIsolationTests<br/>type"]
-  type_StageCoach.ApiService.Data.StageCoachDbContext["StageCoach.ApiService.Data.StageCoachDbContext<br/>type"]
-  type_StageCoach.ApiService.Controllers.ChildrenController["StageCoach.ApiService.Controllers.ChildrenController<br/>type"]
-  type_StageCoach.ApiService.Models.Child["StageCoach.ApiService.Models.Child<br/>type"]
-  type_StageCoach.ApiService.Controllers.CreateChildRequest["StageCoach.ApiService.Controllers.CreateChildRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.UpdateChildRequest["StageCoach.ApiService.Controllers.UpdateChildRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.AddGuardianRequest["StageCoach.ApiService.Controllers.AddGuardianRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.EnrollmentsController["StageCoach.ApiService.Controllers.EnrollmentsController<br/>type"]
-  type_StageCoach.ApiService.Models.Enrollment["StageCoach.ApiService.Models.Enrollment<br/>type"]
-  type_StageCoach.ApiService.Models.EnrollmentStatus["StageCoach.ApiService.Models.EnrollmentStatus<br/>type"]
-  type_StageCoach.ApiService.Controllers.CreateEnrollmentRequest["StageCoach.ApiService.Controllers.CreateEnrollmentRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest["StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.EventsController["StageCoach.ApiService.Controllers.EventsController<br/>type"]
-  type_StageCoach.ApiService.Models.Event["StageCoach.ApiService.Models.Event<br/>type"]
-  type_StageCoach.ApiService.Models.EventType["StageCoach.ApiService.Models.EventType<br/>type"]
-  type_StageCoach.ApiService.Controllers.CreateEventRequest["StageCoach.ApiService.Controllers.CreateEventRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.UpdateEventRequest["StageCoach.ApiService.Controllers.UpdateEventRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.EventEnrollmentStatus["StageCoach.ApiService.Controllers.EventEnrollmentStatus<br/>type"]
-  type_StageCoach.ApiService.Controllers.StudiosController["StageCoach.ApiService.Controllers.StudiosController<br/>type"]
-  type_StageCoach.ApiService.Models.Studio["StageCoach.ApiService.Models.Studio<br/>type"]
-  type_StageCoach.ApiService.Controllers.CreateStudioRequest["StageCoach.ApiService.Controllers.CreateStudioRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.UpdateStudioRequest["StageCoach.ApiService.Controllers.UpdateStudioRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.TenantsController["StageCoach.ApiService.Controllers.TenantsController<br/>type"]
-  type_StageCoach.ApiService.Models.Tenant["StageCoach.ApiService.Models.Tenant<br/>type"]
-  type_StageCoach.ApiService.Controllers.CreateTenantRequest["StageCoach.ApiService.Controllers.CreateTenantRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.UpdateTenantRequest["StageCoach.ApiService.Controllers.UpdateTenantRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.UsersController["StageCoach.ApiService.Controllers.UsersController<br/>type"]
-  type_StageCoach.ApiService.Models.User["StageCoach.ApiService.Models.User<br/>type"]
-  type_StageCoach.ApiService.Controllers.CreateUserRequest["StageCoach.ApiService.Controllers.CreateUserRequest<br/>type"]
-  type_StageCoach.ApiService.Controllers.UpdateUserRequest["StageCoach.ApiService.Controllers.UpdateUserRequest<br/>type"]
-  type_StageCoach.ApiService.Models.GuardianLink["StageCoach.ApiService.Models.GuardianLink<br/>type"]
-  type_StageCoach.ApiService.Models.ClassSchedule["StageCoach.ApiService.Models.ClassSchedule<br/>type"]
-  type_StageCoach.ApiService.Models.CampSession["StageCoach.ApiService.Models.CampSession<br/>type"]
-  type_StageCoach.ApiService.Models.Venue["StageCoach.ApiService.Models.Venue<br/>type"]
-  type_StageCoach.ApiService.Models.Seat["StageCoach.ApiService.Models.Seat<br/>type"]
-  type_StageCoach.ApiService.Models.Performance["StageCoach.ApiService.Models.Performance<br/>type"]
-  type_StageCoach.ApiService.Models.PriceTier["StageCoach.ApiService.Models.PriceTier<br/>type"]
-  type_StageCoach.ApiService.Models.Ticket["StageCoach.ApiService.Models.Ticket<br/>type"]
-  type_StageCoach.ApiService.Models.Order["StageCoach.ApiService.Models.Order<br/>type"]
-  type_StageCoach.ApiService.Models.Payment["StageCoach.ApiService.Models.Payment<br/>type"]
-  type_StageCoach.ApiService.Models.VolunteerOpportunity["StageCoach.ApiService.Models.VolunteerOpportunity<br/>type"]
-  type_StageCoach.ApiService.Models.VolunteerSignup["StageCoach.ApiService.Models.VolunteerSignup<br/>type"]
-  type_StageCoach.ApiService.Models.Role["StageCoach.ApiService.Models.Role<br/>type"]
-  type_StageCoach.ApiService.Models.CastAssignment["StageCoach.ApiService.Models.CastAssignment<br/>type"]
-  type_StageCoach.ApiService.Models.CostumeItem["StageCoach.ApiService.Models.CostumeItem<br/>type"]
-  type_StageCoach.ApiService.Models.FormTemplate["StageCoach.ApiService.Models.FormTemplate<br/>type"]
-  type_StageCoach.ApiService.Models.FormSignature["StageCoach.ApiService.Models.FormSignature<br/>type"]
-  type_StageCoach.ApiService.Models.AuditEvent["StageCoach.ApiService.Models.AuditEvent<br/>type"]
-  type_StageCoach.ApiService.Models.Notification["StageCoach.ApiService.Models.Notification<br/>type"]
-  type_StageCoach.Web.WeatherApiClient["StageCoach.Web.WeatherApiClient<br/>type"]
-  type_StageCoach.Web.WeatherForecast["StageCoach.Web.WeatherForecast<br/>type"]
-  type_StageCoach.ApiService.Migrations.init["StageCoach.ApiService.Migrations.init<br/>type"]
-  type_StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot["StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot<br/>type"]
-  type_StageCoach.ApiService.Models.TenantEntity["StageCoach.ApiService.Models.TenantEntity<br/>type"]
-  type_StageCoach.ApiService.Models.GuardianRole["StageCoach.ApiService.Models.GuardianRole<br/>type"]
-  type_StageCoach.ApiService.Models.OrderStatus["StageCoach.ApiService.Models.OrderStatus<br/>type"]
-  type_StageCoach.ApiService.Models.PaymentStatus["StageCoach.ApiService.Models.PaymentStatus<br/>type"]
-  type_StageCoach.ApiService.Models.TicketStatus["StageCoach.ApiService.Models.TicketStatus<br/>type"]
-  type_StageCoach.ApiService.Models.VolunteerStatus["StageCoach.ApiService.Models.VolunteerStatus<br/>type"]
-  type_StageCoach.ApiService.Models.CostumeStatus["StageCoach.ApiService.Models.CostumeStatus<br/>type"]
-  type_StageCoach.ApiService.Models.AuditAction["StageCoach.ApiService.Models.AuditAction<br/>type"]
-  type_StageCoach.ApiService.Models.NotificationType["StageCoach.ApiService.Models.NotificationType<br/>type"]
-  type_StageCoach.ApiService.Models.NotificationStatus["StageCoach.ApiService.Models.NotificationStatus<br/>type"]
-  type_StageCoach.ApiService.Models.UserRole["StageCoach.ApiService.Models.UserRole<br/>type"]
-  type_StageCoach.ApiService.Services.DatabaseInitializer["StageCoach.ApiService.Services.DatabaseInitializer<br/>type"]
-  proj_80f3c4f9_1e6f_47f4_877b_236ad34e9126 -->|project-ref:1| proj_02579a96_5941_43a4_bf83_5e52748aab85
-  proj_36b3082f_f8b5_403d_85a3_abb27604b541 -->|project-ref:1| proj_02579a96_5941_43a4_bf83_5e52748aab85
-  proj_d1f9f0b3_719d_416c_a83e_05ce2fb74f06 -->|project-ref:1| proj_80f3c4f9_1e6f_47f4_877b_236ad34e9126
-  proj_d1f9f0b3_719d_416c_a83e_05ce2fb74f06 -->|project-ref:1| proj_02579a96_5941_43a4_bf83_5e52748aab85
-  type_StageCoach.Tests.TenantIsolationTests -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Models.Child
-  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Models.Child
-  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Models.Child
-  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateChildRequest
-  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateChildRequest
-  type_StageCoach.ApiService.Controllers.ChildrenController -->|type-usage:1| type_StageCoach.ApiService.Controllers.AddGuardianRequest
-  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
-  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Models.EnrollmentStatus
-  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
-  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
-  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateEnrollmentRequest
-  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest
-  type_StageCoach.ApiService.Controllers.EnrollmentsController -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
-  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Models.EventType
-  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateEventRequest
-  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateEventRequest
-  type_StageCoach.ApiService.Controllers.EventsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.EventEnrollmentStatus
-  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
-  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
-  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
-  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateStudioRequest
-  type_StageCoach.ApiService.Controllers.StudiosController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateStudioRequest
-  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
-  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
-  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
-  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateTenantRequest
-  type_StageCoach.ApiService.Controllers.TenantsController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateTenantRequest
-  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Controllers.CreateUserRequest
-  type_StageCoach.ApiService.Controllers.UsersController -->|type-usage:1| type_StageCoach.ApiService.Controllers.UpdateUserRequest
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Child
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.GuardianLink
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.ClassSchedule
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.CampSession
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Venue
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Seat
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Performance
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.PriceTier
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Ticket
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Order
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Payment
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerOpportunity
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerSignup
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Role
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.CastAssignment
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.CostumeItem
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.FormTemplate
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.FormSignature
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.AuditEvent
-  type_StageCoach.ApiService.Data.StageCoachDbContext -->|type-usage:1| type_StageCoach.ApiService.Models.Notification
-  type_StageCoach.Web.WeatherApiClient -->|type-usage:1| type_StageCoach.Web.WeatherForecast
-  type_StageCoach.ApiService.Migrations.init -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Models.TenantEntity -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
-  type_StageCoach.ApiService.Models.Child -->|type-usage:1| type_StageCoach.ApiService.Models.GuardianLink
-  type_StageCoach.ApiService.Models.Child -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
-  type_StageCoach.ApiService.Models.Child -->|type-usage:1| type_StageCoach.ApiService.Models.CastAssignment
-  type_StageCoach.ApiService.Models.Child -->|type-usage:1| type_StageCoach.ApiService.Models.CostumeItem
-  type_StageCoach.ApiService.Models.Child -->|type-usage:1| type_StageCoach.ApiService.Models.FormSignature
-  type_StageCoach.ApiService.Models.GuardianLink -->|type-usage:1| type_StageCoach.ApiService.Models.GuardianRole
-  type_StageCoach.ApiService.Models.GuardianLink -->|type-usage:1| type_StageCoach.ApiService.Models.Child
-  type_StageCoach.ApiService.Models.GuardianLink -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.EventType
-  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
-  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.ClassSchedule
-  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.CampSession
-  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
-  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.Performance
-  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerOpportunity
-  type_StageCoach.ApiService.Models.Event -->|type-usage:1| type_StageCoach.ApiService.Models.Role
-  type_StageCoach.ApiService.Models.ClassSchedule -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Models.CampSession -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Models.Enrollment -->|type-usage:1| type_StageCoach.ApiService.Models.EnrollmentStatus
-  type_StageCoach.ApiService.Models.Enrollment -->|type-usage:1| type_StageCoach.ApiService.Models.Child
-  type_StageCoach.ApiService.Models.Enrollment -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Models.Enrollment -->|type-usage:1| type_StageCoach.ApiService.Models.Order
-  type_StageCoach.ApiService.Models.Order -->|type-usage:1| type_StageCoach.ApiService.Models.OrderStatus
-  type_StageCoach.ApiService.Models.Order -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Models.Order -->|type-usage:1| type_StageCoach.ApiService.Models.Payment
-  type_StageCoach.ApiService.Models.Order -->|type-usage:1| type_StageCoach.ApiService.Models.Ticket
-  type_StageCoach.ApiService.Models.Order -->|type-usage:1| type_StageCoach.ApiService.Models.Enrollment
-  type_StageCoach.ApiService.Models.Payment -->|type-usage:1| type_StageCoach.ApiService.Models.PaymentStatus
-  type_StageCoach.ApiService.Models.Payment -->|type-usage:1| type_StageCoach.ApiService.Models.Order
-  type_StageCoach.ApiService.Models.Ticket -->|type-usage:1| type_StageCoach.ApiService.Models.TicketStatus
-  type_StageCoach.ApiService.Models.Ticket -->|type-usage:1| type_StageCoach.ApiService.Models.Performance
-  type_StageCoach.ApiService.Models.Ticket -->|type-usage:1| type_StageCoach.ApiService.Models.Seat
-  type_StageCoach.ApiService.Models.Ticket -->|type-usage:1| type_StageCoach.ApiService.Models.Order
-  type_StageCoach.ApiService.Models.VolunteerOpportunity -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Models.VolunteerOpportunity -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerSignup
-  type_StageCoach.ApiService.Models.VolunteerSignup -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerStatus
-  type_StageCoach.ApiService.Models.VolunteerSignup -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerOpportunity
-  type_StageCoach.ApiService.Models.VolunteerSignup -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Models.Role -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Models.Role -->|type-usage:1| type_StageCoach.ApiService.Models.CastAssignment
-  type_StageCoach.ApiService.Models.Role -->|type-usage:1| type_StageCoach.ApiService.Models.CostumeItem
-  type_StageCoach.ApiService.Models.CastAssignment -->|type-usage:1| type_StageCoach.ApiService.Models.Role
-  type_StageCoach.ApiService.Models.CastAssignment -->|type-usage:1| type_StageCoach.ApiService.Models.Child
-  type_StageCoach.ApiService.Models.CostumeItem -->|type-usage:1| type_StageCoach.ApiService.Models.CostumeStatus
-  type_StageCoach.ApiService.Models.CostumeItem -->|type-usage:1| type_StageCoach.ApiService.Models.Role
-  type_StageCoach.ApiService.Models.CostumeItem -->|type-usage:1| type_StageCoach.ApiService.Models.Child
-  type_StageCoach.ApiService.Models.FormTemplate -->|type-usage:1| type_StageCoach.ApiService.Models.FormSignature
-  type_StageCoach.ApiService.Models.FormSignature -->|type-usage:1| type_StageCoach.ApiService.Models.FormTemplate
-  type_StageCoach.ApiService.Models.FormSignature -->|type-usage:1| type_StageCoach.ApiService.Models.Child
-  type_StageCoach.ApiService.Models.FormSignature -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Models.AuditEvent -->|type-usage:1| type_StageCoach.ApiService.Models.AuditAction
-  type_StageCoach.ApiService.Models.AuditEvent -->|type-usage:1| type_StageCoach.ApiService.Models.Tenant
-  type_StageCoach.ApiService.Models.AuditEvent -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Models.Notification -->|type-usage:1| type_StageCoach.ApiService.Models.NotificationType
-  type_StageCoach.ApiService.Models.Notification -->|type-usage:1| type_StageCoach.ApiService.Models.NotificationStatus
-  type_StageCoach.ApiService.Models.Notification -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Models.Tenant -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
-  type_StageCoach.ApiService.Models.Tenant -->|type-usage:1| type_StageCoach.ApiService.Models.User
-  type_StageCoach.ApiService.Models.Tenant -->|type-usage:1| type_StageCoach.ApiService.Models.Child
-  type_StageCoach.ApiService.Models.Studio -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Models.Studio -->|type-usage:1| type_StageCoach.ApiService.Models.Venue
-  type_StageCoach.ApiService.Models.User -->|type-usage:1| type_StageCoach.ApiService.Models.UserRole
-  type_StageCoach.ApiService.Models.User -->|type-usage:1| type_StageCoach.ApiService.Models.GuardianLink
-  type_StageCoach.ApiService.Models.User -->|type-usage:1| type_StageCoach.ApiService.Models.Order
-  type_StageCoach.ApiService.Models.User -->|type-usage:1| type_StageCoach.ApiService.Models.VolunteerSignup
-  type_StageCoach.ApiService.Models.Venue -->|type-usage:1| type_StageCoach.ApiService.Models.Studio
-  type_StageCoach.ApiService.Models.Venue -->|type-usage:1| type_StageCoach.ApiService.Models.Seat
-  type_StageCoach.ApiService.Models.Venue -->|type-usage:1| type_StageCoach.ApiService.Models.Performance
-  type_StageCoach.ApiService.Models.Seat -->|type-usage:1| type_StageCoach.ApiService.Models.Venue
-  type_StageCoach.ApiService.Models.Seat -->|type-usage:1| type_StageCoach.ApiService.Models.Ticket
-  type_StageCoach.ApiService.Models.Performance -->|type-usage:1| type_StageCoach.ApiService.Models.Event
-  type_StageCoach.ApiService.Models.Performance -->|type-usage:1| type_StageCoach.ApiService.Models.Venue
-  type_StageCoach.ApiService.Models.Performance -->|type-usage:1| type_StageCoach.ApiService.Models.PriceTier
-  type_StageCoach.ApiService.Models.Performance -->|type-usage:1| type_StageCoach.ApiService.Models.Ticket
-  type_StageCoach.ApiService.Models.PriceTier -->|type-usage:1| type_StageCoach.ApiService.Models.Performance
-  type_StageCoach.ApiService.Services.DatabaseInitializer -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  type_StageCoach.ApiService.Services.DatabaseInitializer -->|type-usage:1| type_StageCoach.ApiService.Data.StageCoachDbContext
-  proj_d1f9f0b3_719d_416c_a83e_05ce2fb74f06 -->|namespace-coupling:1| proj_80f3c4f9_1e6f_47f4_877b_236ad34e9126
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b["TagzApp.Common<br/>project"]
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165["TagzApp.UnitTest<br/>project"]
+  proj_abfcba57_3851_425d_bdcc_99344d9eab03["TagzApp.WebTest<br/>project|UI"]
+  proj_769b4aa9_89dc_4f57_ab03_340b0c9c51e2["TagzApp.Providers.Mastodon<br/>project"]
+  proj_cb5f0728_b756_4958_b33b_1cccbf15bdef["TagzApp.Providers.Youtube<br/>project"]
+  proj_ba66a83d_49f3_47ce_9d03_cc04199e938b["TagzApp.Communication<br/>project"]
+  proj_6893b796_c0a0_4bda_9f6a_bf135b327be3["TagzApp.Providers.Twitter<br/>project"]
+  proj_0172b537_e568_456d_8ce3_0ed8b6f4ecda["TagzApp.Providers.TwitchChat<br/>project"]
+  proj_779bfff5_31f5_48d5_a60a_daf53c2d150d["TagzApp.Providers.Blazot<br/>project"]
+  proj_cde8f135_e592_4907_bf85_17c401599051["TagzApp.Storage.Postgres<br/>project"]
+  proj_a048e008_801d_4906_9283_e5cebfe6e31d["TagzApp.Storage.Postgres.Security<br/>project"]
+  proj_a5c121ae_25c9_4d78_9dc8_19f78dbccaab["TagzApp.Providers.YouTubeChat<br/>project"]
+  proj_a1f8e544_2f51_4e4c_9799_ba98a022463d["TagzApp.Providers.AzureQueue<br/>project"]
+  proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea["TagzApp.Security<br/>project"]
+  proj_a9d29578_746f_44cc_b6b1_f390079f292d["TagzApp.Storage.Sqlite.Security<br/>project"]
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9["TagzApp.Blazor<br/>project"]
+  proj_5e7dc450_305e_4778_9215_49ddc099c370["TagzApp.Blazor.Client<br/>project"]
+  proj_ad97cc65_32af_43c1_b3d4_d5bd01f46355["TagzApp.ViewModels<br/>project"]
+  proj_0975adb5_a331_4243_816e_1b95c79cd34a["TagzApp.Components<br/>project"]
+  proj_a650b230_c796_4cf4_ba54_6e60fe883eb8["TagzApp.Providers.Bluesky<br/>project"]
+  proj_7da2ada1_f541_434b_a23b_6b7591366091["TagzApp.TwitchRelay<br/>project"]
+  proj_496ac20a_7a1f_473d_8610_78cbcce5362e["TagzApp.AppHost<br/>project"]
+  proj_c9e3e3ea_8672_439c_81db_1b77713e353c["TagzApp.ServiceDefaults<br/>project"]
+  proj_9659b871_9c3e_4f1a_87ce_54fff63ec2bb["TagzApp.MigrationService<br/>project"]
+  proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc["TagzApp.Common.Client<br/>project"]
+  proj_fc4925de_8b13_4703_bc26_25b862350efc["TagzApp.Lib.AzureQueue<br/>project"]
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|project-ref:1| proj_779bfff5_31f5_48d5_a60a_daf53c2d150d
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|project-ref:1| proj_769b4aa9_89dc_4f57_ab03_340b0c9c51e2
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|project-ref:1| proj_0172b537_e568_456d_8ce3_0ed8b6f4ecda
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|project-ref:1| proj_cb5f0728_b756_4958_b33b_1cccbf15bdef
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_abfcba57_3851_425d_bdcc_99344d9eab03 -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_abfcba57_3851_425d_bdcc_99344d9eab03 -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_769b4aa9_89dc_4f57_ab03_340b0c9c51e2 -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_769b4aa9_89dc_4f57_ab03_340b0c9c51e2 -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_769b4aa9_89dc_4f57_ab03_340b0c9c51e2 -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_cb5f0728_b756_4958_b33b_1cccbf15bdef -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_cb5f0728_b756_4958_b33b_1cccbf15bdef -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_cb5f0728_b756_4958_b33b_1cccbf15bdef -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_ba66a83d_49f3_47ce_9d03_cc04199e938b -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_ba66a83d_49f3_47ce_9d03_cc04199e938b -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_6893b796_c0a0_4bda_9f6a_bf135b327be3 -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_6893b796_c0a0_4bda_9f6a_bf135b327be3 -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_6893b796_c0a0_4bda_9f6a_bf135b327be3 -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_0172b537_e568_456d_8ce3_0ed8b6f4ecda -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_0172b537_e568_456d_8ce3_0ed8b6f4ecda -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_0172b537_e568_456d_8ce3_0ed8b6f4ecda -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_779bfff5_31f5_48d5_a60a_daf53c2d150d -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_779bfff5_31f5_48d5_a60a_daf53c2d150d -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_779bfff5_31f5_48d5_a60a_daf53c2d150d -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|project-ref:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|project-ref:1| proj_a048e008_801d_4906_9283_e5cebfe6e31d
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_a048e008_801d_4906_9283_e5cebfe6e31d -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_a048e008_801d_4906_9283_e5cebfe6e31d -->|project-ref:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a048e008_801d_4906_9283_e5cebfe6e31d -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_a5c121ae_25c9_4d78_9dc8_19f78dbccaab -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_a5c121ae_25c9_4d78_9dc8_19f78dbccaab -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_a5c121ae_25c9_4d78_9dc8_19f78dbccaab -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_a1f8e544_2f51_4e4c_9799_ba98a022463d -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_a1f8e544_2f51_4e4c_9799_ba98a022463d -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_a1f8e544_2f51_4e4c_9799_ba98a022463d -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_a9d29578_746f_44cc_b6b1_f390079f292d -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_a9d29578_746f_44cc_b6b1_f390079f292d -->|project-ref:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a9d29578_746f_44cc_b6b1_f390079f292d -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_5e7dc450_305e_4778_9215_49ddc099c370
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_a1f8e544_2f51_4e4c_9799_ba98a022463d
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_779bfff5_31f5_48d5_a60a_daf53c2d150d
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_a650b230_c796_4cf4_ba54_6e60fe883eb8
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_769b4aa9_89dc_4f57_ab03_340b0c9c51e2
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_0172b537_e568_456d_8ce3_0ed8b6f4ecda
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_6893b796_c0a0_4bda_9f6a_bf135b327be3
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_a5c121ae_25c9_4d78_9dc8_19f78dbccaab
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_cb5f0728_b756_4958_b33b_1cccbf15bdef
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_c9e3e3ea_8672_439c_81db_1b77713e353c
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_cde8f135_e592_4907_bf85_17c401599051
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_a9d29578_746f_44cc_b6b1_f390079f292d
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_0975adb5_a331_4243_816e_1b95c79cd34a
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_a048e008_801d_4906_9283_e5cebfe6e31d
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|project-ref:1| proj_ad97cc65_32af_43c1_b3d4_d5bd01f46355
+  proj_5e7dc450_305e_4778_9215_49ddc099c370 -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_5e7dc450_305e_4778_9215_49ddc099c370 -->|project-ref:1| proj_0975adb5_a331_4243_816e_1b95c79cd34a
+  proj_5e7dc450_305e_4778_9215_49ddc099c370 -->|project-ref:1| proj_ad97cc65_32af_43c1_b3d4_d5bd01f46355
+  proj_ad97cc65_32af_43c1_b3d4_d5bd01f46355 -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_a650b230_c796_4cf4_ba54_6e60fe883eb8 -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_a650b230_c796_4cf4_ba54_6e60fe883eb8 -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_a650b230_c796_4cf4_ba54_6e60fe883eb8 -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_9659b871_9c3e_4f1a_87ce_54fff63ec2bb -->|project-ref:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_9659b871_9c3e_4f1a_87ce_54fff63ec2bb -->|project-ref:1| proj_c9e3e3ea_8672_439c_81db_1b77713e353c
+  proj_9659b871_9c3e_4f1a_87ce_54fff63ec2bb -->|project-ref:1| proj_cde8f135_e592_4907_bf85_17c401599051
+  proj_9659b871_9c3e_4f1a_87ce_54fff63ec2bb -->|project-ref:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_9659b871_9c3e_4f1a_87ce_54fff63ec2bb -->|project-ref:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_9659b871_9c3e_4f1a_87ce_54fff63ec2bb -->|project-ref:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_9659b871_9c3e_4f1a_87ce_54fff63ec2bb -->|project-ref:1| proj_a048e008_801d_4906_9283_e5cebfe6e31d
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|namespace-coupling:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|namespace-coupling:3| proj_cb5f0728_b756_4958_b33b_1cccbf15bdef
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|namespace-coupling:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|namespace-coupling:1| proj_769b4aa9_89dc_4f57_ab03_340b0c9c51e2
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|namespace-coupling:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|namespace-coupling:2| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|namespace-coupling:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|namespace-coupling:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_b1eb99e1_3624_4584_b633_e3dae4276165 -->|namespace-coupling:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_0172b537_e568_456d_8ce3_0ed8b6f4ecda -->|namespace-coupling:2| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_0172b537_e568_456d_8ce3_0ed8b6f4ecda -->|namespace-coupling:9| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_0172b537_e568_456d_8ce3_0ed8b6f4ecda -->|namespace-coupling:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_0172b537_e568_456d_8ce3_0ed8b6f4ecda -->|namespace-coupling:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:3| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:5| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:10| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:3| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:7| proj_ad97cc65_32af_43c1_b3d4_d5bd01f46355
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:5| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:4| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:1| proj_ad97cc65_32af_43c1_b3d4_d5bd01f46355
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:3| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_35ae2449_84e0_4702_b2b4_2104b6706ca9 -->|namespace-coupling:3| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_abfcba57_3851_425d_bdcc_99344d9eab03 -->|namespace-coupling:7| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:6| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:2| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:7| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:5| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:9| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:1| proj_ba66a83d_49f3_47ce_9d03_cc04199e938b
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:2| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:13| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:3| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:3| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:2| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:2| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_cde8f135_e592_4907_bf85_17c401599051 -->|namespace-coupling:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_cb5f0728_b756_4958_b33b_1cccbf15bdef -->|namespace-coupling:8| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_a9d29578_746f_44cc_b6b1_f390079f292d -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a9d29578_746f_44cc_b6b1_f390079f292d -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a9d29578_746f_44cc_b6b1_f390079f292d -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a9d29578_746f_44cc_b6b1_f390079f292d -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a9d29578_746f_44cc_b6b1_f390079f292d -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a048e008_801d_4906_9283_e5cebfe6e31d -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a048e008_801d_4906_9283_e5cebfe6e31d -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a048e008_801d_4906_9283_e5cebfe6e31d -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a048e008_801d_4906_9283_e5cebfe6e31d -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_a048e008_801d_4906_9283_e5cebfe6e31d -->|namespace-coupling:1| proj_a9f01a3c_dc0f_4e68_a5f4_ee0d71c617ea
+  proj_769b4aa9_89dc_4f57_ab03_340b0c9c51e2 -->|namespace-coupling:2| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_769b4aa9_89dc_4f57_ab03_340b0c9c51e2 -->|namespace-coupling:9| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_769b4aa9_89dc_4f57_ab03_340b0c9c51e2 -->|namespace-coupling:2| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_a5c121ae_25c9_4d78_9dc8_19f78dbccaab -->|namespace-coupling:10| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_779bfff5_31f5_48d5_a60a_daf53c2d150d -->|namespace-coupling:2| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_779bfff5_31f5_48d5_a60a_daf53c2d150d -->|namespace-coupling:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_779bfff5_31f5_48d5_a60a_daf53c2d150d -->|namespace-coupling:2| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_779bfff5_31f5_48d5_a60a_daf53c2d150d -->|namespace-coupling:4| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_779bfff5_31f5_48d5_a60a_daf53c2d150d -->|namespace-coupling:8| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_a650b230_c796_4cf4_ba54_6e60fe883eb8 -->|namespace-coupling:10| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_ad97cc65_32af_43c1_b3d4_d5bd01f46355 -->|namespace-coupling:8| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_ad97cc65_32af_43c1_b3d4_d5bd01f46355 -->|namespace-coupling:1| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_a1f8e544_2f51_4e4c_9799_ba98a022463d -->|namespace-coupling:9| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_ba66a83d_49f3_47ce_9d03_cc04199e938b -->|namespace-coupling:2| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_ba66a83d_49f3_47ce_9d03_cc04199e938b -->|namespace-coupling:1| proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b
+  proj_ba66a83d_49f3_47ce_9d03_cc04199e938b -->|namespace-coupling:2| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_6893b796_c0a0_4bda_9f6a_bf135b327be3 -->|namespace-coupling:10| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b -->|namespace-coupling:2| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b -->|namespace-coupling:2| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b -->|namespace-coupling:5| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b -->|namespace-coupling:8| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b -->|namespace-coupling:7| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b -->|namespace-coupling:9| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b -->|namespace-coupling:2| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b -->|namespace-coupling:2| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc
+  proj_4ecb0b16_89af_4ebf_a12f_6fde0c5de32b -->|namespace-coupling:2| proj_5fabe97f_89dd_4bce_9422_cede2c64ccbc

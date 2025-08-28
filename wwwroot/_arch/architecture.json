@@ -1,1530 +1,1172 @@
 {
   "Nodes": [
     {
-      "Id": "proj:8864661e-5545-468d-b16a-d2f2f0186942",
+      "Id": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
       "Kind": "project",
-      "Name": "StageCoach.AppHost",
+      "Name": "TagzApp.Common",
       "Layer": null,
-      "ProjectPath": "/home/mitchell/Documents/GitHub/StageCoach_Aspire/StageCoach.AppHost/StageCoach.AppHost.csproj",
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Common/TagzApp.Common.csproj",
       "Namespace": null
     },
     {
-      "Id": "proj:02579a96-5941-43a4-bf83-5e52748aab85",
+      "Id": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
       "Kind": "project",
-      "Name": "StageCoach.ServiceDefaults",
+      "Name": "TagzApp.UnitTest",
       "Layer": null,
-      "ProjectPath": "/home/mitchell/Documents/GitHub/StageCoach_Aspire/StageCoach.ServiceDefaults/StageCoach.ServiceDefaults.csproj",
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.UnitTest/TagzApp.UnitTest.csproj",
       "Namespace": null
     },
     {
-      "Id": "proj:80f3c4f9-1e6f-47f4-877b-236ad34e9126",
+      "Id": "proj:abfcba57-3851-425d-bdcc-99344d9eab03",
       "Kind": "project",
-      "Name": "StageCoach.ApiService",
+      "Name": "TagzApp.WebTest",
       "Layer": "UI",
-      "ProjectPath": "/home/mitchell/Documents/GitHub/StageCoach_Aspire/StageCoach.ApiService/StageCoach.ApiService.csproj",
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.WebTest/TagzApp.WebTest.csproj",
       "Namespace": null
     },
     {
-      "Id": "proj:36b3082f-f8b5-403d-85a3-abb27604b541",
+      "Id": "proj:769b4aa9-89dc-4f57-ab03-340b0c9c51e2",
       "Kind": "project",
-      "Name": "StageCoach.Web",
-      "Layer": "UI",
-      "ProjectPath": "/home/mitchell/Documents/GitHub/StageCoach_Aspire/StageCoach.Web/StageCoach.Web.csproj",
+      "Name": "TagzApp.Providers.Mastodon",
+      "Layer": null,
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Providers.Mastodon/TagzApp.Providers.Mastodon.csproj",
       "Namespace": null
     },
     {
-      "Id": "proj:d1f9f0b3-719d-416c-a83e-05ce2fb74f06",
+      "Id": "proj:cb5f0728-b756-4958-b33b-1cccbf15bdef",
       "Kind": "project",
-      "Name": "StageCoach.Tests",
+      "Name": "TagzApp.Providers.Youtube",
       "Layer": null,
-      "ProjectPath": "/home/mitchell/Documents/GitHub/StageCoach_Aspire/StageCoach.Tests/StageCoach.Tests.csproj",
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Providers.Youtube/TagzApp.Providers.Youtube.csproj",
       "Namespace": null
     },
     {
-      "Id": "type:StageCoach.Tests.TenantIsolationTests",
-      "Kind": "type",
-      "Name": "StageCoach.Tests.TenantIsolationTests",
+      "Id": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project",
+      "Name": "TagzApp.Communication",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.Tests"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Communication/TagzApp.Communication.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Data.StageCoachDbContext",
+      "Id": "proj:6893b796-c0a0-4bda-9f6a-bf135b327be3",
+      "Kind": "project",
+      "Name": "TagzApp.Providers.Twitter",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Data"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Providers.Twitter/TagzApp.Providers.Twitter.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.ChildrenController",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.ChildrenController",
+      "Id": "proj:0172b537-e568-456d-8ce3-0ed8b6f4ecda",
+      "Kind": "project",
+      "Name": "TagzApp.Providers.TwitchChat",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Providers.TwitchChat/TagzApp.Providers.TwitchChat.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Child",
+      "Id": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
+      "Kind": "project",
+      "Name": "TagzApp.Providers.Blazot",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Providers.Blazot/TagzApp.Providers.Blazot.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.CreateChildRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.CreateChildRequest",
+      "Id": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "Kind": "project",
+      "Name": "TagzApp.Storage.Postgres",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Storage.Postgres/TagzApp.Storage.Postgres.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.UpdateChildRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.UpdateChildRequest",
+      "Id": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "Kind": "project",
+      "Name": "TagzApp.Storage.Postgres.Security",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Storage.Postgres.Security/TagzApp.Storage.Postgres.Security.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.AddGuardianRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.AddGuardianRequest",
+      "Id": "proj:a5c121ae-25c9-4d78-9dc8-19f78dbccaab",
+      "Kind": "project",
+      "Name": "TagzApp.Providers.YouTubeChat",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Providers.YouTubeChat/TagzApp.Providers.YouTubeChat.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.EnrollmentsController",
+      "Id": "proj:a1f8e544-2f51-4e4c-9799-ba98a022463d",
+      "Kind": "project",
+      "Name": "TagzApp.Providers.AzureQueue",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Providers.AzureQueue/TagzApp.Providers.AzureQueue.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Models.Enrollment",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Enrollment",
+      "Id": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "project",
+      "Name": "TagzApp.Security",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Security/TagzApp.Security.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Models.EnrollmentStatus",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.EnrollmentStatus",
+      "Id": "proj:a9d29578-746f-44cc-b6b1-f390079f292d",
+      "Kind": "project",
+      "Name": "TagzApp.Storage.Sqlite.Security",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Storage.Sqlite.Security/TagzApp.Storage.Sqlite.Security.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.CreateEnrollmentRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.CreateEnrollmentRequest",
+      "Id": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "Kind": "project",
+      "Name": "TagzApp.Blazor",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Blazor/TagzApp.Blazor.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest",
+      "Id": "proj:5e7dc450-305e-4778-9215-49ddc099c370",
+      "Kind": "project",
+      "Name": "TagzApp.Blazor.Client",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Blazor.Client/TagzApp.Blazor.Client.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.EventsController",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.EventsController",
+      "Id": "proj:ad97cc65-32af-43c1-b3d4-d5bd01f46355",
+      "Kind": "project",
+      "Name": "TagzApp.ViewModels",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.ViewModels/TagzApp.ViewModels.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Event",
+      "Id": "proj:0975adb5-a331-4243-816e-1b95c79cd34a",
+      "Kind": "project",
+      "Name": "TagzApp.Components",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Components/TagzApp.Components.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Models.EventType",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.EventType",
+      "Id": "proj:a650b230-c796-4cf4-ba54-6e60fe883eb8",
+      "Kind": "project",
+      "Name": "TagzApp.Providers.Bluesky",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Providers.Bluesky/TagzApp.Providers.Bluesky.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.CreateEventRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.CreateEventRequest",
+      "Id": "proj:7da2ada1-f541-434b-a23b-6b7591366091",
+      "Kind": "project",
+      "Name": "TagzApp.TwitchRelay",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.TwitchRelay/TagzApp.TwitchRelay.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.UpdateEventRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.UpdateEventRequest",
+      "Id": "proj:496ac20a-7a1f-473d-8610-78cbcce5362e",
+      "Kind": "project",
+      "Name": "TagzApp.AppHost",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.AppHost/TagzApp.AppHost.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.EventEnrollmentStatus",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.EventEnrollmentStatus",
+      "Id": "proj:c9e3e3ea-8672-439c-81db-1b77713e353c",
+      "Kind": "project",
+      "Name": "TagzApp.ServiceDefaults",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.ServiceDefaults/TagzApp.ServiceDefaults.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.StudiosController",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.StudiosController",
+      "Id": "proj:9659b871-9c3e-4f1a-87ce-54fff63ec2bb",
+      "Kind": "project",
+      "Name": "TagzApp.MigrationService",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.DatabaseMigration/TagzApp.MigrationService.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Models.Studio",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Studio",
+      "Id": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project",
+      "Name": "TagzApp.Common.Client",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/src/TagzApp.Common.Client/TagzApp.Common.Client.csproj",
+      "Namespace": null
     },
     {
-      "Id": "type:StageCoach.ApiService.Controllers.CreateStudioRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.CreateStudioRequest",
+      "Id": "proj:fc4925de-8b13-4703-bc26-25b862350efc",
+      "Kind": "project",
+      "Name": "TagzApp.Lib.AzureQueue",
       "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Controllers.UpdateStudioRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.UpdateStudioRequest",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Controllers.TenantsController",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.TenantsController",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.Tenant",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Tenant",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Controllers.CreateTenantRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.CreateTenantRequest",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Controllers.UpdateTenantRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.UpdateTenantRequest",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Controllers.UsersController",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.UsersController",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.User",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Controllers.CreateUserRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.CreateUserRequest",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Controllers.UpdateUserRequest",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Controllers.UpdateUserRequest",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Controllers"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.GuardianLink",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.GuardianLink",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.ClassSchedule",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.ClassSchedule",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.CampSession",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.CampSession",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.Venue",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Venue",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.Seat",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Seat",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.Performance",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Performance",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.PriceTier",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.PriceTier",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.Ticket",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Ticket",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.Order",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Order",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.Payment",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Payment",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.VolunteerOpportunity",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.VolunteerSignup",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.VolunteerSignup",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.Role",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Role",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.CastAssignment",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.CastAssignment",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.CostumeItem",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.CostumeItem",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.FormTemplate",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.FormTemplate",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.FormSignature",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.FormSignature",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.AuditEvent",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.AuditEvent",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.Notification",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.Notification",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.Web.WeatherApiClient",
-      "Kind": "type",
-      "Name": "StageCoach.Web.WeatherApiClient",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.Web"
-    },
-    {
-      "Id": "type:StageCoach.Web.WeatherForecast",
-      "Kind": "type",
-      "Name": "StageCoach.Web.WeatherForecast",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.Web"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Migrations.init",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Migrations.init",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Migrations"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Migrations"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.TenantEntity",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.TenantEntity",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.GuardianRole",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.GuardianRole",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.OrderStatus",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.OrderStatus",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.PaymentStatus",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.PaymentStatus",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.TicketStatus",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.TicketStatus",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.VolunteerStatus",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.VolunteerStatus",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.CostumeStatus",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.CostumeStatus",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.AuditAction",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.AuditAction",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.NotificationType",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.NotificationType",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.NotificationStatus",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.NotificationStatus",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Models.UserRole",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Models.UserRole",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Models"
-    },
-    {
-      "Id": "type:StageCoach.ApiService.Services.DatabaseInitializer",
-      "Kind": "type",
-      "Name": "StageCoach.ApiService.Services.DatabaseInitializer",
-      "Layer": null,
-      "ProjectPath": null,
-      "Namespace": "StageCoach.ApiService.Services"
+      "ProjectPath": "/home/mitchell/Documents/GitHub/TagzApp/int/TagzApp.Lib.AzureQueue/TagzApp.Lib.AzureQueue.csproj",
+      "Namespace": null
     }
   ],
   "Edges": [
     {
-      "From": "proj:80f3c4f9-1e6f-47f4-877b-236ad34e9126",
-      "To": "proj:02579a96-5941-43a4-bf83-5e52748aab85",
+      "From": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
       "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "proj:36b3082f-f8b5-403d-85a3-abb27604b541",
-      "To": "proj:02579a96-5941-43a4-bf83-5e52748aab85",
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
       "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "proj:d1f9f0b3-719d-416c-a83e-05ce2fb74f06",
-      "To": "proj:80f3c4f9-1e6f-47f4-877b-236ad34e9126",
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
       "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "proj:d1f9f0b3-719d-416c-a83e-05ce2fb74f06",
-      "To": "proj:02579a96-5941-43a4-bf83-5e52748aab85",
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:769b4aa9-89dc-4f57-ab03-340b0c9c51e2",
       "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.Tests.TenantIsolationTests",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:0172b537-e568-456d-8ce3-0ed8b6f4ecda",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:cb5f0728-b756-4958-b33b-1cccbf15bdef",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
-      "To": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type-usage",
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
-      "To": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type-usage",
+      "From": "proj:abfcba57-3851-425d-bdcc-99344d9eab03",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
-      "To": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type-usage",
+      "From": "proj:abfcba57-3851-425d-bdcc-99344d9eab03",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
-      "To": "type:StageCoach.ApiService.Controllers.CreateChildRequest",
-      "Kind": "type-usage",
+      "From": "proj:769b4aa9-89dc-4f57-ab03-340b0c9c51e2",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
-      "To": "type:StageCoach.ApiService.Controllers.UpdateChildRequest",
-      "Kind": "type-usage",
+      "From": "proj:769b4aa9-89dc-4f57-ab03-340b0c9c51e2",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.ChildrenController",
-      "To": "type:StageCoach.ApiService.Controllers.AddGuardianRequest",
-      "Kind": "type-usage",
+      "From": "proj:769b4aa9-89dc-4f57-ab03-340b0c9c51e2",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:cb5f0728-b756-4958-b33b-1cccbf15bdef",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:cb5f0728-b756-4958-b33b-1cccbf15bdef",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
-      "To": "type:StageCoach.ApiService.Models.Enrollment",
-      "Kind": "type-usage",
+      "From": "proj:cb5f0728-b756-4958-b33b-1cccbf15bdef",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
-      "To": "type:StageCoach.ApiService.Models.EnrollmentStatus",
-      "Kind": "type-usage",
+      "From": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
-      "To": "type:StageCoach.ApiService.Models.Enrollment",
-      "Kind": "type-usage",
+      "From": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
-      "To": "type:StageCoach.ApiService.Models.Enrollment",
-      "Kind": "type-usage",
+      "From": "proj:6893b796-c0a0-4bda-9f6a-bf135b327be3",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
-      "To": "type:StageCoach.ApiService.Controllers.CreateEnrollmentRequest",
-      "Kind": "type-usage",
+      "From": "proj:6893b796-c0a0-4bda-9f6a-bf135b327be3",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
-      "To": "type:StageCoach.ApiService.Controllers.UpdateEnrollmentStatusRequest",
-      "Kind": "type-usage",
+      "From": "proj:6893b796-c0a0-4bda-9f6a-bf135b327be3",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EnrollmentsController",
-      "To": "type:StageCoach.ApiService.Models.Enrollment",
-      "Kind": "type-usage",
+      "From": "proj:0172b537-e568-456d-8ce3-0ed8b6f4ecda",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EventsController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:0172b537-e568-456d-8ce3-0ed8b6f4ecda",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EventsController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:0172b537-e568-456d-8ce3-0ed8b6f4ecda",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EventsController",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
+      "From": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EventsController",
-      "To": "type:StageCoach.ApiService.Models.EventType",
-      "Kind": "type-usage",
+      "From": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EventsController",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
+      "From": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EventsController",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EventsController",
-      "To": "type:StageCoach.ApiService.Controllers.CreateEventRequest",
-      "Kind": "type-usage",
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EventsController",
-      "To": "type:StageCoach.ApiService.Controllers.UpdateEventRequest",
-      "Kind": "type-usage",
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.EventsController",
-      "To": "type:StageCoach.ApiService.Controllers.EventEnrollmentStatus",
-      "Kind": "type-usage",
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
-      "To": "type:StageCoach.ApiService.Models.Studio",
-      "Kind": "type-usage",
+      "From": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
-      "To": "type:StageCoach.ApiService.Models.Studio",
-      "Kind": "type-usage",
+      "From": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
-      "To": "type:StageCoach.ApiService.Models.Studio",
-      "Kind": "type-usage",
+      "From": "proj:a5c121ae-25c9-4d78-9dc8-19f78dbccaab",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
-      "To": "type:StageCoach.ApiService.Controllers.CreateStudioRequest",
-      "Kind": "type-usage",
+      "From": "proj:a5c121ae-25c9-4d78-9dc8-19f78dbccaab",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.StudiosController",
-      "To": "type:StageCoach.ApiService.Controllers.UpdateStudioRequest",
-      "Kind": "type-usage",
+      "From": "proj:a5c121ae-25c9-4d78-9dc8-19f78dbccaab",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:a1f8e544-2f51-4e4c-9799-ba98a022463d",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:a1f8e544-2f51-4e4c-9799-ba98a022463d",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
-      "To": "type:StageCoach.ApiService.Models.Tenant",
-      "Kind": "type-usage",
+      "From": "proj:a1f8e544-2f51-4e4c-9799-ba98a022463d",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
-      "To": "type:StageCoach.ApiService.Models.Tenant",
-      "Kind": "type-usage",
+      "From": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
-      "To": "type:StageCoach.ApiService.Models.Tenant",
-      "Kind": "type-usage",
+      "From": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
-      "To": "type:StageCoach.ApiService.Controllers.CreateTenantRequest",
-      "Kind": "type-usage",
+      "From": "proj:a9d29578-746f-44cc-b6b1-f390079f292d",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.TenantsController",
-      "To": "type:StageCoach.ApiService.Controllers.UpdateTenantRequest",
-      "Kind": "type-usage",
+      "From": "proj:a9d29578-746f-44cc-b6b1-f390079f292d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.UsersController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:a9d29578-746f-44cc-b6b1-f390079f292d",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.UsersController",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.UsersController",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:5e7dc450-305e-4778-9215-49ddc099c370",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.UsersController",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:a1f8e544-2f51-4e4c-9799-ba98a022463d",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.UsersController",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.UsersController",
-      "To": "type:StageCoach.ApiService.Controllers.CreateUserRequest",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:a650b230-c796-4cf4-ba54-6e60fe883eb8",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Controllers.UsersController",
-      "To": "type:StageCoach.ApiService.Controllers.UpdateUserRequest",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:769b4aa9-89dc-4f57-ab03-340b0c9c51e2",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:0172b537-e568-456d-8ce3-0ed8b6f4ecda",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Tenant",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:6893b796-c0a0-4bda-9f6a-bf135b327be3",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Studio",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:a5c121ae-25c9-4d78-9dc8-19f78dbccaab",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:cb5f0728-b756-4958-b33b-1cccbf15bdef",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.GuardianLink",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:c9e3e3ea-8672-439c-81db-1b77713e353c",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.ClassSchedule",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:a9d29578-746f-44cc-b6b1-f390079f292d",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.CampSession",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Enrollment",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Venue",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:0975adb5-a331-4243-816e-1b95c79cd34a",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Seat",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Performance",
-      "Kind": "type-usage",
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:ad97cc65-32af-43c1-b3d4-d5bd01f46355",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.PriceTier",
-      "Kind": "type-usage",
+      "From": "proj:5e7dc450-305e-4778-9215-49ddc099c370",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Ticket",
-      "Kind": "type-usage",
+      "From": "proj:5e7dc450-305e-4778-9215-49ddc099c370",
+      "To": "proj:0975adb5-a331-4243-816e-1b95c79cd34a",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Order",
-      "Kind": "type-usage",
+      "From": "proj:5e7dc450-305e-4778-9215-49ddc099c370",
+      "To": "proj:ad97cc65-32af-43c1-b3d4-d5bd01f46355",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Payment",
-      "Kind": "type-usage",
+      "From": "proj:ad97cc65-32af-43c1-b3d4-d5bd01f46355",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
-      "Kind": "type-usage",
+      "From": "proj:a650b230-c796-4cf4-ba54-6e60fe883eb8",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.VolunteerSignup",
-      "Kind": "type-usage",
+      "From": "proj:a650b230-c796-4cf4-ba54-6e60fe883eb8",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Role",
-      "Kind": "type-usage",
+      "From": "proj:a650b230-c796-4cf4-ba54-6e60fe883eb8",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.CastAssignment",
-      "Kind": "type-usage",
+      "From": "proj:9659b871-9c3e-4f1a-87ce-54fff63ec2bb",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.CostumeItem",
-      "Kind": "type-usage",
+      "From": "proj:9659b871-9c3e-4f1a-87ce-54fff63ec2bb",
+      "To": "proj:c9e3e3ea-8672-439c-81db-1b77713e353c",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.FormTemplate",
-      "Kind": "type-usage",
+      "From": "proj:9659b871-9c3e-4f1a-87ce-54fff63ec2bb",
+      "To": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.FormSignature",
-      "Kind": "type-usage",
+      "From": "proj:9659b871-9c3e-4f1a-87ce-54fff63ec2bb",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.AuditEvent",
-      "Kind": "type-usage",
+      "From": "proj:9659b871-9c3e-4f1a-87ce-54fff63ec2bb",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "To": "type:StageCoach.ApiService.Models.Notification",
-      "Kind": "type-usage",
+      "From": "proj:9659b871-9c3e-4f1a-87ce-54fff63ec2bb",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.Web.WeatherApiClient",
-      "To": "type:StageCoach.Web.WeatherForecast",
-      "Kind": "type-usage",
+      "From": "proj:9659b871-9c3e-4f1a-87ce-54fff63ec2bb",
+      "To": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "Kind": "project-ref",
       "Weight": 1
     },
     {
-      "From": "type:StageCoach.ApiService.Migrations.init",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Migrations.StageCoachDbContextModelSnapshot",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.TenantEntity",
-      "To": "type:StageCoach.ApiService.Models.Tenant",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Child",
-      "To": "type:StageCoach.ApiService.Models.GuardianLink",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Child",
-      "To": "type:StageCoach.ApiService.Models.Enrollment",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Child",
-      "To": "type:StageCoach.ApiService.Models.CastAssignment",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Child",
-      "To": "type:StageCoach.ApiService.Models.CostumeItem",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Child",
-      "To": "type:StageCoach.ApiService.Models.FormSignature",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.GuardianLink",
-      "To": "type:StageCoach.ApiService.Models.GuardianRole",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.GuardianLink",
-      "To": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.GuardianLink",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Event",
-      "To": "type:StageCoach.ApiService.Models.EventType",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Event",
-      "To": "type:StageCoach.ApiService.Models.Studio",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Event",
-      "To": "type:StageCoach.ApiService.Models.ClassSchedule",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Event",
-      "To": "type:StageCoach.ApiService.Models.CampSession",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Event",
-      "To": "type:StageCoach.ApiService.Models.Enrollment",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Event",
-      "To": "type:StageCoach.ApiService.Models.Performance",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Event",
-      "To": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Event",
-      "To": "type:StageCoach.ApiService.Models.Role",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.ClassSchedule",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.CampSession",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Enrollment",
-      "To": "type:StageCoach.ApiService.Models.EnrollmentStatus",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Enrollment",
-      "To": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Enrollment",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Enrollment",
-      "To": "type:StageCoach.ApiService.Models.Order",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Order",
-      "To": "type:StageCoach.ApiService.Models.OrderStatus",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Order",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Order",
-      "To": "type:StageCoach.ApiService.Models.Payment",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Order",
-      "To": "type:StageCoach.ApiService.Models.Ticket",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Order",
-      "To": "type:StageCoach.ApiService.Models.Enrollment",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Payment",
-      "To": "type:StageCoach.ApiService.Models.PaymentStatus",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Payment",
-      "To": "type:StageCoach.ApiService.Models.Order",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Ticket",
-      "To": "type:StageCoach.ApiService.Models.TicketStatus",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Ticket",
-      "To": "type:StageCoach.ApiService.Models.Performance",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Ticket",
-      "To": "type:StageCoach.ApiService.Models.Seat",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Ticket",
-      "To": "type:StageCoach.ApiService.Models.Order",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
-      "To": "type:StageCoach.ApiService.Models.VolunteerSignup",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.VolunteerSignup",
-      "To": "type:StageCoach.ApiService.Models.VolunteerStatus",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.VolunteerSignup",
-      "To": "type:StageCoach.ApiService.Models.VolunteerOpportunity",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.VolunteerSignup",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Role",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Role",
-      "To": "type:StageCoach.ApiService.Models.CastAssignment",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Role",
-      "To": "type:StageCoach.ApiService.Models.CostumeItem",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.CastAssignment",
-      "To": "type:StageCoach.ApiService.Models.Role",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.CastAssignment",
-      "To": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.CostumeItem",
-      "To": "type:StageCoach.ApiService.Models.CostumeStatus",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.CostumeItem",
-      "To": "type:StageCoach.ApiService.Models.Role",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.CostumeItem",
-      "To": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.FormTemplate",
-      "To": "type:StageCoach.ApiService.Models.FormSignature",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.FormSignature",
-      "To": "type:StageCoach.ApiService.Models.FormTemplate",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.FormSignature",
-      "To": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.FormSignature",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.AuditEvent",
-      "To": "type:StageCoach.ApiService.Models.AuditAction",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.AuditEvent",
-      "To": "type:StageCoach.ApiService.Models.Tenant",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.AuditEvent",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Notification",
-      "To": "type:StageCoach.ApiService.Models.NotificationType",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Notification",
-      "To": "type:StageCoach.ApiService.Models.NotificationStatus",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Notification",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Tenant",
-      "To": "type:StageCoach.ApiService.Models.Studio",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Tenant",
-      "To": "type:StageCoach.ApiService.Models.User",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Tenant",
-      "To": "type:StageCoach.ApiService.Models.Child",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Studio",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Studio",
-      "To": "type:StageCoach.ApiService.Models.Venue",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.User",
-      "To": "type:StageCoach.ApiService.Models.UserRole",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.User",
-      "To": "type:StageCoach.ApiService.Models.GuardianLink",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.User",
-      "To": "type:StageCoach.ApiService.Models.Order",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.User",
-      "To": "type:StageCoach.ApiService.Models.VolunteerSignup",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Venue",
-      "To": "type:StageCoach.ApiService.Models.Studio",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Venue",
-      "To": "type:StageCoach.ApiService.Models.Seat",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Venue",
-      "To": "type:StageCoach.ApiService.Models.Performance",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Seat",
-      "To": "type:StageCoach.ApiService.Models.Venue",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Seat",
-      "To": "type:StageCoach.ApiService.Models.Ticket",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Performance",
-      "To": "type:StageCoach.ApiService.Models.Event",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Performance",
-      "To": "type:StageCoach.ApiService.Models.Venue",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Performance",
-      "To": "type:StageCoach.ApiService.Models.PriceTier",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.Performance",
-      "To": "type:StageCoach.ApiService.Models.Ticket",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Models.PriceTier",
-      "To": "type:StageCoach.ApiService.Models.Performance",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Services.DatabaseInitializer",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "type:StageCoach.ApiService.Services.DatabaseInitializer",
-      "To": "type:StageCoach.ApiService.Data.StageCoachDbContext",
-      "Kind": "type-usage",
-      "Weight": 1
-    },
-    {
-      "From": "proj:d1f9f0b3-719d-416c-a83e-05ce2fb74f06",
-      "To": "proj:80f3c4f9-1e6f-47f4-877b-236ad34e9126",
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
       "Kind": "namespace-coupling",
       "Weight": 1
+    },
+    {
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:cb5f0728-b756-4958-b33b-1cccbf15bdef",
+      "Kind": "namespace-coupling",
+      "Weight": 3
+    },
+    {
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:769b4aa9-89dc-4f57-ab03-340b0c9c51e2",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:b1eb99e1-3624-4584-b633-e3dae4276165",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:0172b537-e568-456d-8ce3-0ed8b6f4ecda",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:0172b537-e568-456d-8ce3-0ed8b6f4ecda",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 9
+    },
+    {
+      "From": "proj:0172b537-e568-456d-8ce3-0ed8b6f4ecda",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:0172b537-e568-456d-8ce3-0ed8b6f4ecda",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 3
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 5
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 10
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 3
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:ad97cc65-32af-43c1-b3d4-d5bd01f46355",
+      "Kind": "namespace-coupling",
+      "Weight": 7
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 5
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 4
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:ad97cc65-32af-43c1-b3d4-d5bd01f46355",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 3
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:35ae2449-84e0-4702-b2b4-2104b6706ca9",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 3
+    },
+    {
+      "From": "proj:abfcba57-3851-425d-bdcc-99344d9eab03",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 7
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 6
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 7
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 5
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 9
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 13
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 3
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 3
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:cde8f135-e592-4907-bf85-17c401599051",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:cb5f0728-b756-4958-b33b-1cccbf15bdef",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 8
+    },
+    {
+      "From": "proj:a9d29578-746f-44cc-b6b1-f390079f292d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:a9d29578-746f-44cc-b6b1-f390079f292d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:a9d29578-746f-44cc-b6b1-f390079f292d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:a9d29578-746f-44cc-b6b1-f390079f292d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:a9d29578-746f-44cc-b6b1-f390079f292d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:a048e008-801d-4906-9283-e5cebfe6e31d",
+      "To": "proj:a9f01a3c-dc0f-4e68-a5f4-ee0d71c617ea",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:769b4aa9-89dc-4f57-ab03-340b0c9c51e2",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:769b4aa9-89dc-4f57-ab03-340b0c9c51e2",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 9
+    },
+    {
+      "From": "proj:769b4aa9-89dc-4f57-ab03-340b0c9c51e2",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:a5c121ae-25c9-4d78-9dc8-19f78dbccaab",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 10
+    },
+    {
+      "From": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 4
+    },
+    {
+      "From": "proj:779bfff5-31f5-48d5-a60a-daf53c2d150d",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 8
+    },
+    {
+      "From": "proj:a650b230-c796-4cf4-ba54-6e60fe883eb8",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 10
+    },
+    {
+      "From": "proj:ad97cc65-32af-43c1-b3d4-d5bd01f46355",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 8
+    },
+    {
+      "From": "proj:ad97cc65-32af-43c1-b3d4-d5bd01f46355",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:a1f8e544-2f51-4e4c-9799-ba98a022463d",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 9
+    },
+    {
+      "From": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "To": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "Kind": "namespace-coupling",
+      "Weight": 1
+    },
+    {
+      "From": "proj:ba66a83d-49f3-47ce-9d03-cc04199e938b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:6893b796-c0a0-4bda-9f6a-bf135b327be3",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 10
+    },
+    {
+      "From": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 5
+    },
+    {
+      "From": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 8
+    },
+    {
+      "From": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 7
+    },
+    {
+      "From": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 9
+    },
+    {
+      "From": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 2
+    },
+    {
+      "From": "proj:4ecb0b16-89af-4ebf-a12f-6fde0c5de32b",
+      "To": "proj:5fabe97f-89dd-4bce-9422-cede2c64ccbc",
+      "Kind": "namespace-coupling",
+      "Weight": 2
     }
   ],
   "Metrics": {
-    "ProjectCount": 5,
-    "EdgeCount": 160
+    "ProjectCount": 26,
+    "EdgeCount": 159
   }
 }
